@@ -1,0 +1,36 @@
+{
+  "subject_id": "SYNTHETIC-DYC-AEON-001",
+  "identity_claim": "BRANCH_DESCENDANT",
+  "source_lineage": ["BIO-SYNTHETIC-DYC-2026"],
+  "dikwp_transform_signature": {
+    "D->D": 0.59, "D->I": 0.66, "D->K": 0.73, "D->W": 0.39, "D->P": 0.46,
+    "I->D": 0.70, "I->I": 0.77, "I->K": 0.43, "I->W": 0.50, "I->P": 0.57,
+    "K->D": 0.40, "K->I": 0.47, "K->K": 0.54, "K->W": 0.61, "K->P": 0.68,
+    "W->D": 0.51, "W->I": 0.58, "W->K": 0.65, "W->W": 0.72, "W->P": 0.38,
+    "P->D": 0.62, "P->I": 0.69, "P->K": 0.76, "P->W": 0.42, "P->P": 0.49
+  },
+  "continuity_axes": {
+    "content_fidelity": 0.76,
+    "transform_fidelity": 0.68,
+    "meta_rule_fidelity": 0.57,
+    "causal_overlap": 0.16,
+    "temporal_overlap": 0.24,
+    "self_authorship": 0.52,
+    "embodiment": 0.18,
+    "valence_continuity": 0.14,
+    "autobiographical_continuity": 0.70,
+    "relational_continuity": 0.62,
+    "viability_closure": 0.42,
+    "substrate_resilience": 0.66,
+    "reversibility": 0.90,
+    "fork_control": 0.78
+  },
+  "fork_disclosure": true,
+  "reversible_stage": true,
+  "phenomenal_residual": 0.79,
+  "prohibited_claims": [
+    "不得宣称这是唯一原主体",
+    "不得宣称第一人称体验已迁移",
+    "不得把AI推测伪装为本人记忆"
+  ]
+}

@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dikwp-aeon2"
+version = "1.0.0"
+description = "Informational immortality, consciousness migration, identity lineage and DIKWP transformation research OS"
+requires-python = ">=3.10"
+authors = [{name = "DIKWP-AEON2 research prototype"}]
+license = {text = "Apache-2.0"}
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

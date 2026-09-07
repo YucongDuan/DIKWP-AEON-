@@ -1,0 +1,113 @@
+{
+  "nodes": [
+    {
+      "id": "BIO-DYC-2026",
+      "label_cn": "段玉聪生物主体（合成示例）",
+      "substrate": "biological",
+      "created_year": 2026,
+      "status": "ACTIVE",
+      "parents": [],
+      "causal_share_from_parents": {},
+      "authorized_identity_claim": "ORIGINAL_BIOLOGICAL_PERSON"
+    },
+    {
+      "id": "TWIN-DYC-2032",
+      "label_cn": "语义因果数字孪生",
+      "substrate": "cloud+local",
+      "created_year": 2032,
+      "status": "ACTIVE",
+      "parents": [
+        "BIO-DYC-2026"
+      ],
+      "causal_share_from_parents": {
+        "BIO-DYC-2026": 0.58
+      },
+      "authorized_identity_claim": "BRANCH_DESCENDANT"
+    },
+    {
+      "id": "COS-DYC-2038",
+      "label_cn": "闭环外脑共我",
+      "substrate": "neural+digital hybrid",
+      "created_year": 2038,
+      "status": "ACTIVE",
+      "parents": [
+        "BIO-DYC-2026"
+      ],
+      "causal_share_from_parents": {
+        "BIO-DYC-2026": 0.84
+      },
+      "authorized_identity_claim": "MIGRATION_CANDIDATE"
+    },
+    {
+      "id": "LINEAGE-A-2048",
+      "label_cn": "信息生命分支A",
+      "substrate": "distributed digital",
+      "created_year": 2048,
+      "status": "ACTIVE",
+      "parents": [
+        "COS-DYC-2038"
+      ],
+      "causal_share_from_parents": {
+        "COS-DYC-2038": 0.79
+      },
+      "authorized_identity_claim": "BRANCH_DESCENDANT"
+    },
+    {
+      "id": "LINEAGE-B-2048",
+      "label_cn": "信息生命分支B",
+      "substrate": "embodied robotic",
+      "created_year": 2048,
+      "status": "ACTIVE",
+      "parents": [
+        "COS-DYC-2038"
+      ],
+      "causal_share_from_parents": {
+        "COS-DYC-2038": 0.76
+      },
+      "authorized_identity_claim": "BRANCH_DESCENDANT"
+    }
+  ],
+  "events": [
+    {
+      "type": "ROOT",
+      "node": "BIO-DYC-2026",
+      "year": 2026
+    },
+    {
+      "type": "BRANCH",
+      "parent": "BIO-DYC-2026",
+      "child": "TWIN-DYC-2032",
+      "year": 2032,
+      "causal_share": 0.58
+    },
+    {
+      "type": "BRANCH",
+      "parent": "BIO-DYC-2026",
+      "child": "COS-DYC-2038",
+      "year": 2038,
+      "causal_share": 0.72
+    },
+    {
+      "type": "HANDOVER",
+      "source": "BIO-DYC-2026",
+      "target": "COS-DYC-2038",
+      "year": 2042,
+      "share": 0.84,
+      "reversible": true
+    },
+    {
+      "type": "BRANCH",
+      "parent": "COS-DYC-2038",
+      "child": "LINEAGE-A-2048",
+      "year": 2048,
+      "causal_share": 0.79
+    },
+    {
+      "type": "BRANCH",
+      "parent": "COS-DYC-2038",
+      "child": "LINEAGE-B-2048",
+      "year": 2048,
+      "causal_share": 0.76
+    }
+  ]
+}

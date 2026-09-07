@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/dikwp-aeon2/information_self_passport.schema.json",
+  "title": "DIKWP-AEON2 Information Self Passport",
+  "type": "object",
+  "required": ["subject_id", "identity_claim", "source_lineage", "dikwp_transform_signature", "phenomenal_residual"],
+  "properties": {
+    "subject_id": {"type": "string"},
+    "identity_claim": {
+      "enum": ["DATA_ARCHIVE", "GENERATIVE_MEMORIAL", "PERSONA_EMULATION", "COGNITIVE_TWIN", "BRANCH_DESCENDANT", "HYBRID_COSELF", "MIGRATION_CANDIDATE", "INFORMATION_LIFE", "OPEN_ENDED_LINEAGE"]
+    },
+    "source_lineage": {
+      "type": "array",
+      "items": {"type": "string"}
+    },
+    "dikwp_transform_signature": {
+      "type": "object",
+      "minProperties": 25,
+      "maxProperties": 25,
+      "additionalProperties": {"type": "number", "minimum": 0, "maximum": 1}
+    },
+    "continuity_axes": {
+      "type": "object",
+      "additionalProperties": {"type": "number", "minimum": 0, "maximum": 1}
+    },
+    "fork_disclosure": {"type": "boolean"},
+    "reversible_stage": {"type": "boolean"},
+    "phenomenal_residual": {"type": "number", "exclusiveMinimum": 0, "maximum": 1},
+    "prohibited_claims": {
+      "type": "array",
+      "items": {"type": "string"}
+    }
+  },
+  "additionalProperties": false
+}

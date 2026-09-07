@@ -1,0 +1,51 @@
+{
+  "name": "PCJH - Progressive Causal Jurisdiction Handover",
+  "name_cn": "渐进因果管辖权交接协议",
+  "principle_cn": "迁移不是复制一个结果，而是在原生主体持续存在时，把产生下一状态的因果作者权逐步、可逆地交给新基质。",
+  "stages": [
+    {
+      "id": "S0_BASELINE",
+      "name_cn": "原生基线",
+      "artificial_authority": 0.0,
+      "requirements_cn": ["建立本人DIKWP变换签名", "记录身体、价性、记忆与关系基线", "完成授权和撤回机制"]
+    },
+    {
+      "id": "S1_SHADOW",
+      "name_cn": "影子预测",
+      "artificial_authority": 0.0,
+      "requirements_cn": ["人工模块只预测不执行", "在未见情境检验变换保真", "记录不一致而不覆盖本人"]
+    },
+    {
+      "id": "S2_ASSIST",
+      "name_cn": "辅助建议",
+      "artificial_authority": 0.2,
+      "requirements_cn": ["本人逐项批准", "双向反馈改变模块", "可即时关闭并恢复原生功能"]
+    },
+    {
+      "id": "S3_CO_CONTROL",
+      "name_cn": "共控",
+      "artificial_authority": 0.5,
+      "requirements_cn": ["原生与人工模块同时对下一状态有因果作用", "实施选择性消融和延迟干预", "检测价值、价性和身份漂移"]
+    },
+    {
+      "id": "S4_PRIMARY",
+      "name_cn": "人工主控",
+      "artificial_authority": 0.8,
+      "requirements_cn": ["人工模块承担主要功能", "原生系统保持监督和否决", "跨月验证关系、承诺和自传连续"]
+    },
+    {
+      "id": "S5_AUDITED_RETIREMENT",
+      "name_cn": "审计退役",
+      "artificial_authority": 0.95,
+      "requirements_cn": ["仅在医学必要或不可逆退化时考虑", "独立委员会确认分叉披露与责任继承", "仍不得宣称已证明现象体验连续"]
+    }
+  ],
+  "kill_conditions_cn": [
+    "任何阶段出现非自愿人格或价值改变",
+    "模块伪造本人记忆或隐藏训练来源",
+    "无法恢复到上一个稳定阶段",
+    "单一平台掌握不可撤销的终止权",
+    "出现未披露并行副本",
+    "把操作性迁移候选宣传为现象意识已被证明"
+  ]
+}

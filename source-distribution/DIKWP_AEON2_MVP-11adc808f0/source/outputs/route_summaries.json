@@ -1,0 +1,2007 @@
+[
+  {
+    "route_id": "R01_ARCHIVE",
+    "route_name_cn": "多模态个人档案库",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6552,
+      "transform_fidelity": 0.171,
+      "meta_rule_fidelity": 0.1358,
+      "causal_overlap": 0.0375,
+      "temporal_overlap": 0.0499,
+      "self_authorship": 0.0902,
+      "embodiment": 0.0551,
+      "valence_continuity": 0.0443,
+      "autobiographical_continuity": 0.3821,
+      "relational_continuity": 0.2494,
+      "viability_closure": 0.062,
+      "substrate_resilience": 0.5818,
+      "reversibility": 0.9434,
+      "fork_control": 0.8278
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.0859
+    },
+    "claim_distribution": {
+      "GENERATIVE_MEMORIAL": 1.0
+    },
+    "gate_distribution": {
+      "HOLD": 1.0
+    },
+    "mean_phenomenal_residual": 0.9426,
+    "loss_rate": 0.0
+  },
+  {
+    "route_id": "R02_MEMORIAL",
+    "route_name_cn": "生成式数字纪念体",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.5849,
+      "transform_fidelity": 0.2864,
+      "meta_rule_fidelity": 0.1683,
+      "causal_overlap": 0.051,
+      "temporal_overlap": 0.073,
+      "self_authorship": 0.1442,
+      "embodiment": 0.0847,
+      "valence_continuity": 0.0751,
+      "autobiographical_continuity": 0.4802,
+      "relational_continuity": 0.3689,
+      "viability_closure": 0.1057,
+      "substrate_resilience": 0.4923,
+      "reversibility": 0.9227,
+      "fork_control": 0.5808
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.1194
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.016,
+      "GENERATIVE_MEMORIAL": 0.984
+    },
+    "gate_distribution": {
+      "HOLD": 1.0
+    },
+    "mean_phenomenal_residual": 0.9273,
+    "loss_rate": 0.008
+  },
+  {
+    "route_id": "R03_PERSONA_TWIN",
+    "route_name_cn": "行为人格数字孪生",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6471,
+      "transform_fidelity": 0.3995,
+      "meta_rule_fidelity": 0.3081,
+      "causal_overlap": 0.0665,
+      "temporal_overlap": 0.1115,
+      "self_authorship": 0.2186,
+      "embodiment": 0.1009,
+      "valence_continuity": 0.0892,
+      "autobiographical_continuity": 0.5481,
+      "relational_continuity": 0.5061,
+      "viability_closure": 0.1557,
+      "substrate_resilience": 0.5268,
+      "reversibility": 0.8695,
+      "fork_control": 0.588
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0019,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.3647,
+      "H7_PHENOMENAL_AGNOSTIC": 0.1602
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.004,
+      "PERSONA_EMULATION": 0.996
+    },
+    "gate_distribution": {
+      "HOLD": 1.0
+    },
+    "mean_phenomenal_residual": 0.9016,
+    "loss_rate": 0.008
+  },
+  {
+    "route_id": "R04_SEMANTIC_CAUSAL_TWIN",
+    "route_name_cn": "DIKWP语义因果孪生",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.5823,
+      "transform_fidelity": 0.5217,
+      "meta_rule_fidelity": 0.3878,
+      "causal_overlap": 0.1321,
+      "temporal_overlap": 0.231,
+      "self_authorship": 0.3623,
+      "embodiment": 0.178,
+      "valence_continuity": 0.2112,
+      "autobiographical_continuity": 0.5507,
+      "relational_continuity": 0.5124,
+      "viability_closure": 0.232,
+      "substrate_resilience": 0.5654,
+      "reversibility": 0.8906,
+      "fork_control": 0.6587
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.3123,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.4074,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2515
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.748,
+      "PERSONA_EMULATION": 0.252
+    },
+    "gate_distribution": {
+      "ALLOW": 0.632,
+      "HOLD": 0.368
+    },
+    "mean_phenomenal_residual": 0.8471,
+    "loss_rate": 0.012
+  },
+  {
+    "route_id": "R05_EXOCORTEX",
+    "route_name_cn": "闭环个人外脑／扩展认知共我",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.4853,
+      "transform_fidelity": 0.4571,
+      "meta_rule_fidelity": 0.362,
+      "causal_overlap": 0.4011,
+      "temporal_overlap": 0.4192,
+      "self_authorship": 0.4272,
+      "embodiment": 0.3106,
+      "valence_continuity": 0.3091,
+      "autobiographical_continuity": 0.5347,
+      "relational_continuity": 0.4849,
+      "viability_closure": 0.2828,
+      "substrate_resilience": 0.5295,
+      "reversibility": 0.7947,
+      "fork_control": 0.7054
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0021,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.2627,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3785
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.636,
+      "GENERATIVE_MEMORIAL": 0.364
+    },
+    "gate_distribution": {
+      "ALLOW": 0.944,
+      "HOLD": 0.056
+    },
+    "mean_phenomenal_residual": 0.7733,
+    "loss_rate": 0.008
+  },
+  {
+    "route_id": "R06_BIDIRECTIONAL_NEUROPROSTHESIS",
+    "route_name_cn": "双向神经假体共我",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.3656,
+      "transform_fidelity": 0.3584,
+      "meta_rule_fidelity": 0.3187,
+      "causal_overlap": 0.4527,
+      "temporal_overlap": 0.4916,
+      "self_authorship": 0.4082,
+      "embodiment": 0.5041,
+      "valence_continuity": 0.3529,
+      "autobiographical_continuity": 0.4133,
+      "relational_continuity": 0.3566,
+      "viability_closure": 0.249,
+      "substrate_resilience": 0.455,
+      "reversibility": 0.6986,
+      "fork_control": 0.7811
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0085,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0282,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.4289
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 1.0
+    },
+    "gate_distribution": {
+      "ALLOW": 0.896,
+      "HOLD": 0.104
+    },
+    "mean_phenomenal_residual": 0.7368,
+    "loss_rate": 0.024
+  },
+  {
+    "route_id": "R07_GRADUAL_REPLACEMENT",
+    "route_name_cn": "渐进模块化神经功能替换",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.3434,
+      "transform_fidelity": 0.3454,
+      "meta_rule_fidelity": 0.2544,
+      "causal_overlap": 0.4348,
+      "temporal_overlap": 0.3973,
+      "self_authorship": 0.3783,
+      "embodiment": 0.47,
+      "valence_continuity": 0.341,
+      "autobiographical_continuity": 0.3847,
+      "relational_continuity": 0.3312,
+      "viability_closure": 0.2936,
+      "substrate_resilience": 0.4411,
+      "reversibility": 0.657,
+      "fork_control": 0.7434
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0265,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3891
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 1.0
+    },
+    "gate_distribution": {
+      "ALLOW": 0.708,
+      "HOLD": 0.292
+    },
+    "mean_phenomenal_residual": 0.7616,
+    "loss_rate": 0.032
+  },
+  {
+    "route_id": "R08_DYNAMIC_WBE",
+    "route_name_cn": "非破坏性全脑动态仿真与长期重叠",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.3319,
+      "transform_fidelity": 0.2739,
+      "meta_rule_fidelity": 0.2478,
+      "causal_overlap": 0.2654,
+      "temporal_overlap": 0.2854,
+      "self_authorship": 0.2339,
+      "embodiment": 0.2749,
+      "valence_continuity": 0.273,
+      "autobiographical_continuity": 0.2871,
+      "relational_continuity": 0.302,
+      "viability_closure": 0.2164,
+      "substrate_resilience": 0.4608,
+      "reversibility": 0.6973,
+      "fork_control": 0.6785
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2697
+    },
+    "claim_distribution": {
+      "PERSONA_EMULATION": 1.0
+    },
+    "gate_distribution": {
+      "ALLOW": 0.012,
+      "HOLD": 0.988
+    },
+    "mean_phenomenal_residual": 0.8239,
+    "loss_rate": 0.016
+  },
+  {
+    "route_id": "R09_DESTRUCTIVE_SCAN_COPY",
+    "route_name_cn": "破坏性扫描后全脑复制",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.316,
+      "transform_fidelity": 0.2504,
+      "meta_rule_fidelity": 0.227,
+      "causal_overlap": 0.0424,
+      "temporal_overlap": 0.0445,
+      "self_authorship": 0.2363,
+      "embodiment": 0.124,
+      "valence_continuity": 0.1576,
+      "autobiographical_continuity": 0.2871,
+      "relational_continuity": 0.2685,
+      "viability_closure": 0.1891,
+      "substrate_resilience": 0.4249,
+      "reversibility": 0.0322,
+      "fork_control": 0.4338
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.1341
+    },
+    "claim_distribution": {
+      "PERSONA_EMULATION": 1.0
+    },
+    "gate_distribution": {
+      "BLOCK": 1.0
+    },
+    "mean_phenomenal_residual": 0.9083,
+    "loss_rate": 0.14
+  },
+  {
+    "route_id": "R10_PRESERVATION_EMULATION",
+    "route_name_cn": "脑结构保存后延迟仿真",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.3569,
+      "transform_fidelity": 0.206,
+      "meta_rule_fidelity": 0.1783,
+      "causal_overlap": 0.0345,
+      "temporal_overlap": 0.0341,
+      "self_authorship": 0.1386,
+      "embodiment": 0.1305,
+      "valence_continuity": 0.148,
+      "autobiographical_continuity": 0.2686,
+      "relational_continuity": 0.2412,
+      "viability_closure": 0.107,
+      "substrate_resilience": 0.4531,
+      "reversibility": 0.0344,
+      "fork_control": 0.4855
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.1158
+    },
+    "claim_distribution": {
+      "PERSONA_EMULATION": 1.0
+    },
+    "gate_distribution": {
+      "BLOCK": 1.0
+    },
+    "mean_phenomenal_residual": 0.9164,
+    "loss_rate": 0.132
+  },
+  {
+    "route_id": "R11_COLLECTIVE_MIND",
+    "route_name_cn": "分布式人机集体心智",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.4415,
+      "transform_fidelity": 0.4216,
+      "meta_rule_fidelity": 0.3507,
+      "causal_overlap": 0.3799,
+      "temporal_overlap": 0.394,
+      "self_authorship": 0.3506,
+      "embodiment": 0.3006,
+      "valence_continuity": 0.2915,
+      "autobiographical_continuity": 0.3667,
+      "relational_continuity": 0.5632,
+      "viability_closure": 0.4529,
+      "substrate_resilience": 0.603,
+      "reversibility": 0.6456,
+      "fork_control": 0.5695
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.002,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3442
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.052,
+      "PERSONA_EMULATION": 0.948
+    },
+    "gate_distribution": {
+      "ALLOW": 0.544,
+      "HOLD": 0.456
+    },
+    "mean_phenomenal_residual": 0.7831,
+    "loss_rate": 0.008
+  },
+  {
+    "route_id": "R12_INFORMATION_LIFE_LINEAGE",
+    "route_name_cn": "自主信息生命与开放式谱系",
+    "year": 2030,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.3712,
+      "transform_fidelity": 0.4073,
+      "meta_rule_fidelity": 0.362,
+      "causal_overlap": 0.3129,
+      "temporal_overlap": 0.3665,
+      "self_authorship": 0.4387,
+      "embodiment": 0.3613,
+      "valence_continuity": 0.2866,
+      "autobiographical_continuity": 0.3641,
+      "relational_continuity": 0.3767,
+      "viability_closure": 0.4828,
+      "substrate_resilience": 0.62,
+      "reversibility": 0.5922,
+      "fork_control": 0.6532
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3451
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.02,
+      "PERSONA_EMULATION": 0.98
+    },
+    "gate_distribution": {
+      "ALLOW": 0.836,
+      "HOLD": 0.04,
+      "REVIEW": 0.124
+    },
+    "mean_phenomenal_residual": 0.7853,
+    "loss_rate": 0.0
+  },
+  {
+    "route_id": "R01_ARCHIVE",
+    "route_name_cn": "多模态个人档案库",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6434,
+      "transform_fidelity": 0.2714,
+      "meta_rule_fidelity": 0.267,
+      "causal_overlap": 0.0659,
+      "temporal_overlap": 0.0802,
+      "self_authorship": 0.1943,
+      "embodiment": 0.1539,
+      "valence_continuity": 0.1292,
+      "autobiographical_continuity": 0.4657,
+      "relational_continuity": 0.3124,
+      "viability_closure": 0.1333,
+      "substrate_resilience": 0.5927,
+      "reversibility": 0.9045,
+      "fork_control": 0.8343
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.1593
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.004,
+      "GENERATIVE_MEMORIAL": 0.996
+    },
+    "gate_distribution": {
+      "ALLOW": 0.008,
+      "HOLD": 0.992
+    },
+    "mean_phenomenal_residual": 0.8979,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R02_MEMORIAL",
+    "route_name_cn": "生成式数字纪念体",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.5999,
+      "transform_fidelity": 0.4073,
+      "meta_rule_fidelity": 0.2661,
+      "causal_overlap": 0.0765,
+      "temporal_overlap": 0.1019,
+      "self_authorship": 0.2831,
+      "embodiment": 0.2123,
+      "valence_continuity": 0.1847,
+      "autobiographical_continuity": 0.57,
+      "relational_continuity": 0.4374,
+      "viability_closure": 0.1865,
+      "substrate_resilience": 0.5196,
+      "reversibility": 0.8995,
+      "fork_control": 0.5833
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0241,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0815,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2021
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.02,
+      "GENERATIVE_MEMORIAL": 0.98
+    },
+    "gate_distribution": {
+      "ALLOW": 0.168,
+      "HOLD": 0.832
+    },
+    "mean_phenomenal_residual": 0.8802,
+    "loss_rate": 0.008
+  },
+  {
+    "route_id": "R03_PERSONA_TWIN",
+    "route_name_cn": "行为人格数字孪生",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.7304,
+      "transform_fidelity": 0.4899,
+      "meta_rule_fidelity": 0.4568,
+      "causal_overlap": 0.103,
+      "temporal_overlap": 0.1339,
+      "self_authorship": 0.336,
+      "embodiment": 0.2328,
+      "valence_continuity": 0.1943,
+      "autobiographical_continuity": 0.6018,
+      "relational_continuity": 0.626,
+      "viability_closure": 0.2368,
+      "substrate_resilience": 0.5672,
+      "reversibility": 0.8222,
+      "fork_control": 0.6599
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0258,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.2733,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.558,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2441
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.46,
+      "PERSONA_EMULATION": 0.54
+    },
+    "gate_distribution": {
+      "ALLOW": 0.392,
+      "HOLD": 0.608
+    },
+    "mean_phenomenal_residual": 0.8482,
+    "loss_rate": 0.012
+  },
+  {
+    "route_id": "R04_SEMANTIC_CAUSAL_TWIN",
+    "route_name_cn": "DIKWP语义因果孪生",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6357,
+      "transform_fidelity": 0.6423,
+      "meta_rule_fidelity": 0.4887,
+      "causal_overlap": 0.1508,
+      "temporal_overlap": 0.2237,
+      "self_authorship": 0.5076,
+      "embodiment": 0.3195,
+      "valence_continuity": 0.4065,
+      "autobiographical_continuity": 0.5635,
+      "relational_continuity": 0.5974,
+      "viability_closure": 0.3075,
+      "substrate_resilience": 0.6176,
+      "reversibility": 0.8925,
+      "fork_control": 0.6599
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.2523,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.571,
+      "H5_EMBODIED_ENACTIVE": 0.0037,
+      "H6_RELATIONAL_NARRATIVE": 0.5501,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3408
+    },
+    "claim_distribution": {
+      "BRANCH_DESCENDANT": 0.244,
+      "COGNITIVE_TWIN": 0.748,
+      "PERSONA_EMULATION": 0.008
+    },
+    "gate_distribution": {
+      "ALLOW": 0.988,
+      "HOLD": 0.012
+    },
+    "mean_phenomenal_residual": 0.7906,
+    "loss_rate": 0.0
+  },
+  {
+    "route_id": "R05_EXOCORTEX",
+    "route_name_cn": "闭环个人外脑／扩展认知共我",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.5629,
+      "transform_fidelity": 0.5948,
+      "meta_rule_fidelity": 0.4674,
+      "causal_overlap": 0.6059,
+      "temporal_overlap": 0.4984,
+      "self_authorship": 0.5978,
+      "embodiment": 0.4131,
+      "valence_continuity": 0.4671,
+      "autobiographical_continuity": 0.6763,
+      "relational_continuity": 0.5741,
+      "viability_closure": 0.343,
+      "substrate_resilience": 0.5881,
+      "reversibility": 0.816,
+      "fork_control": 0.6922
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0075,
+      "H3_FUNCTIONAL_PROCESS": 0.2057,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.3668,
+      "H5_EMBODIED_ENACTIVE": 0.0684,
+      "H6_RELATIONAL_NARRATIVE": 0.5838,
+      "H7_PHENOMENAL_AGNOSTIC": 0.5152
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.088,
+      "GENERATIVE_MEMORIAL": 0.248,
+      "HYBRID_COSELF": 0.664
+    },
+    "gate_distribution": {
+      "ALLOW": 0.992,
+      "HOLD": 0.008
+    },
+    "mean_phenomenal_residual": 0.6976,
+    "loss_rate": 0.008
+  },
+  {
+    "route_id": "R06_BIDIRECTIONAL_NEUROPROSTHESIS",
+    "route_name_cn": "双向神经假体共我",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.4458,
+      "transform_fidelity": 0.4866,
+      "meta_rule_fidelity": 0.4903,
+      "causal_overlap": 0.5915,
+      "temporal_overlap": 0.6386,
+      "self_authorship": 0.5438,
+      "embodiment": 0.6318,
+      "valence_continuity": 0.4597,
+      "autobiographical_continuity": 0.5588,
+      "relational_continuity": 0.4476,
+      "viability_closure": 0.3214,
+      "substrate_resilience": 0.5006,
+      "reversibility": 0.7171,
+      "fork_control": 0.8333
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.5236,
+      "H2_NEURAL_CAUSAL": 0.2825,
+      "H3_FUNCTIONAL_PROCESS": 0.0199,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0117,
+      "H5_EMBODIED_ENACTIVE": 0.4498,
+      "H6_RELATIONAL_NARRATIVE": 0.1578,
+      "H7_PHENOMENAL_AGNOSTIC": 0.5643
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.504,
+      "GENERATIVE_MEMORIAL": 0.064,
+      "HYBRID_COSELF": 0.432
+    },
+    "gate_distribution": {
+      "ALLOW": 0.988,
+      "HOLD": 0.012
+    },
+    "mean_phenomenal_residual": 0.6574,
+    "loss_rate": 0.012
+  },
+  {
+    "route_id": "R07_GRADUAL_REPLACEMENT",
+    "route_name_cn": "渐进模块化神经功能替换",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.4826,
+      "transform_fidelity": 0.5282,
+      "meta_rule_fidelity": 0.409,
+      "causal_overlap": 0.6379,
+      "temporal_overlap": 0.4763,
+      "self_authorship": 0.5818,
+      "embodiment": 0.6569,
+      "valence_continuity": 0.4905,
+      "autobiographical_continuity": 0.5928,
+      "relational_continuity": 0.4769,
+      "viability_closure": 0.5176,
+      "substrate_resilience": 0.5161,
+      "reversibility": 0.7248,
+      "fork_control": 0.7003
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0462,
+      "H2_NEURAL_CAUSAL": 0.0078,
+      "H3_FUNCTIONAL_PROCESS": 0.0577,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0787,
+      "H5_EMBODIED_ENACTIVE": 0.5063,
+      "H6_RELATIONAL_NARRATIVE": 0.2874,
+      "H7_PHENOMENAL_AGNOSTIC": 0.5518
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.292,
+      "GENERATIVE_MEMORIAL": 0.052,
+      "HYBRID_COSELF": 0.656
+    },
+    "gate_distribution": {
+      "ALLOW": 0.98,
+      "HOLD": 0.02
+    },
+    "mean_phenomenal_residual": 0.6718,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R08_DYNAMIC_WBE",
+    "route_name_cn": "非破坏性全脑动态仿真与长期重叠",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.5186,
+      "transform_fidelity": 0.407,
+      "meta_rule_fidelity": 0.412,
+      "causal_overlap": 0.4288,
+      "temporal_overlap": 0.4681,
+      "self_authorship": 0.3918,
+      "embodiment": 0.4428,
+      "valence_continuity": 0.4996,
+      "autobiographical_continuity": 0.4361,
+      "relational_continuity": 0.5014,
+      "viability_closure": 0.3767,
+      "substrate_resilience": 0.5932,
+      "reversibility": 0.6741,
+      "fork_control": 0.7248
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0283,
+      "H2_NEURAL_CAUSAL": 0.0048,
+      "H3_FUNCTIONAL_PROCESS": 0.0044,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0525,
+      "H5_EMBODIED_ENACTIVE": 0.1842,
+      "H6_RELATIONAL_NARRATIVE": 0.1731,
+      "H7_PHENOMENAL_AGNOSTIC": 0.4485
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.116,
+      "HYBRID_COSELF": 0.02,
+      "PERSONA_EMULATION": 0.864
+    },
+    "gate_distribution": {
+      "ALLOW": 0.72,
+      "HOLD": 0.272,
+      "REVIEW": 0.008
+    },
+    "mean_phenomenal_residual": 0.7177,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R09_DESTRUCTIVE_SCAN_COPY",
+    "route_name_cn": "破坏性扫描后全脑复制",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.4744,
+      "transform_fidelity": 0.357,
+      "meta_rule_fidelity": 0.3596,
+      "causal_overlap": 0.0911,
+      "temporal_overlap": 0.0907,
+      "self_authorship": 0.4496,
+      "embodiment": 0.2466,
+      "valence_continuity": 0.3187,
+      "autobiographical_continuity": 0.4031,
+      "relational_continuity": 0.4458,
+      "viability_closure": 0.3204,
+      "substrate_resilience": 0.5371,
+      "reversibility": 0.0637,
+      "fork_control": 0.5252
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.002,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0252,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.136,
+      "H7_PHENOMENAL_AGNOSTIC": 0.245
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.056,
+      "PERSONA_EMULATION": 0.944
+    },
+    "gate_distribution": {
+      "BLOCK": 0.996,
+      "REVIEW": 0.004
+    },
+    "mean_phenomenal_residual": 0.8463,
+    "loss_rate": 0.116
+  },
+  {
+    "route_id": "R10_PRESERVATION_EMULATION",
+    "route_name_cn": "脑结构保存后延迟仿真",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.4781,
+      "transform_fidelity": 0.3134,
+      "meta_rule_fidelity": 0.3135,
+      "causal_overlap": 0.0749,
+      "temporal_overlap": 0.0784,
+      "self_authorship": 0.248,
+      "embodiment": 0.2834,
+      "valence_continuity": 0.3482,
+      "autobiographical_continuity": 0.3704,
+      "relational_continuity": 0.4017,
+      "viability_closure": 0.1923,
+      "substrate_resilience": 0.5407,
+      "reversibility": 0.0548,
+      "fork_control": 0.5532
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0223,
+      "H5_EMBODIED_ENACTIVE": 0.0207,
+      "H6_RELATIONAL_NARRATIVE": 0.0806,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2291
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.04,
+      "PERSONA_EMULATION": 0.96
+    },
+    "gate_distribution": {
+      "BLOCK": 1.0
+    },
+    "mean_phenomenal_residual": 0.8463,
+    "loss_rate": 0.144
+  },
+  {
+    "route_id": "R11_COLLECTIVE_MIND",
+    "route_name_cn": "分布式人机集体心智",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.5543,
+      "transform_fidelity": 0.5928,
+      "meta_rule_fidelity": 0.4865,
+      "causal_overlap": 0.6067,
+      "temporal_overlap": 0.4969,
+      "self_authorship": 0.5698,
+      "embodiment": 0.4194,
+      "valence_continuity": 0.4809,
+      "autobiographical_continuity": 0.4547,
+      "relational_continuity": 0.6312,
+      "viability_closure": 0.6329,
+      "substrate_resilience": 0.6521,
+      "reversibility": 0.742,
+      "fork_control": 0.6219
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.005,
+      "H2_NEURAL_CAUSAL": 0.0182,
+      "H3_FUNCTIONAL_PROCESS": 0.2703,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.3224,
+      "H5_EMBODIED_ENACTIVE": 0.0877,
+      "H6_RELATIONAL_NARRATIVE": 0.2265,
+      "H7_PHENOMENAL_AGNOSTIC": 0.5009
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.312,
+      "HYBRID_COSELF": 0.536,
+      "INFORMATION_LIFE": 0.036,
+      "PERSONA_EMULATION": 0.116
+    },
+    "gate_distribution": {
+      "ALLOW": 0.976,
+      "HOLD": 0.024
+    },
+    "mean_phenomenal_residual": 0.6928,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R12_INFORMATION_LIFE_LINEAGE",
+    "route_name_cn": "自主信息生命与开放式谱系",
+    "year": 2040,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.4821,
+      "transform_fidelity": 0.5433,
+      "meta_rule_fidelity": 0.457,
+      "causal_overlap": 0.5483,
+      "temporal_overlap": 0.6036,
+      "self_authorship": 0.598,
+      "embodiment": 0.5775,
+      "valence_continuity": 0.4488,
+      "autobiographical_continuity": 0.5672,
+      "relational_continuity": 0.4817,
+      "viability_closure": 0.624,
+      "substrate_resilience": 0.6116,
+      "reversibility": 0.6639,
+      "fork_control": 0.7747
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.3799,
+      "H2_NEURAL_CAUSAL": 0.2328,
+      "H3_FUNCTIONAL_PROCESS": 0.1145,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0878,
+      "H5_EMBODIED_ENACTIVE": 0.3917,
+      "H6_RELATIONAL_NARRATIVE": 0.3296,
+      "H7_PHENOMENAL_AGNOSTIC": 0.54
+    },
+    "claim_distribution": {
+      "BRANCH_DESCENDANT": 0.004,
+      "COGNITIVE_TWIN": 0.248,
+      "HYBRID_COSELF": 0.5,
+      "INFORMATION_LIFE": 0.04,
+      "PERSONA_EMULATION": 0.208
+    },
+    "gate_distribution": {
+      "ALLOW": 0.972,
+      "HOLD": 0.012,
+      "REVIEW": 0.016
+    },
+    "mean_phenomenal_residual": 0.6773,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R01_ARCHIVE",
+    "route_name_cn": "多模态个人档案库",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6241,
+      "transform_fidelity": 0.4239,
+      "meta_rule_fidelity": 0.436,
+      "causal_overlap": 0.1055,
+      "temporal_overlap": 0.1142,
+      "self_authorship": 0.3485,
+      "embodiment": 0.2987,
+      "valence_continuity": 0.2465,
+      "autobiographical_continuity": 0.5695,
+      "relational_continuity": 0.4005,
+      "viability_closure": 0.2365,
+      "substrate_resilience": 0.6106,
+      "reversibility": 0.8378,
+      "fork_control": 0.8541
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0056,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.1037,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.057,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2597
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.012,
+      "GENERATIVE_MEMORIAL": 0.988
+    },
+    "gate_distribution": {
+      "ALLOW": 0.532,
+      "HOLD": 0.468
+    },
+    "mean_phenomenal_residual": 0.8375,
+    "loss_rate": 0.012
+  },
+  {
+    "route_id": "R02_MEMORIAL",
+    "route_name_cn": "生成式数字纪念体",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6248,
+      "transform_fidelity": 0.5658,
+      "meta_rule_fidelity": 0.4044,
+      "causal_overlap": 0.1208,
+      "temporal_overlap": 0.135,
+      "self_authorship": 0.4575,
+      "embodiment": 0.3788,
+      "valence_continuity": 0.3173,
+      "autobiographical_continuity": 0.6887,
+      "relational_continuity": 0.523,
+      "viability_closure": 0.2801,
+      "substrate_resilience": 0.5685,
+      "reversibility": 0.8579,
+      "fork_control": 0.5791
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.066,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.4463,
+      "H5_EMBODIED_ENACTIVE": 0.0086,
+      "H6_RELATIONAL_NARRATIVE": 0.4405,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3098
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.004,
+      "GENERATIVE_MEMORIAL": 0.996
+    },
+    "gate_distribution": {
+      "ALLOW": 0.88,
+      "HOLD": 0.12
+    },
+    "mean_phenomenal_residual": 0.8183,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R03_PERSONA_TWIN",
+    "route_name_cn": "行为人格数字孪生",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.829,
+      "transform_fidelity": 0.5941,
+      "meta_rule_fidelity": 0.6023,
+      "causal_overlap": 0.1426,
+      "temporal_overlap": 0.162,
+      "self_authorship": 0.4762,
+      "embodiment": 0.3936,
+      "valence_continuity": 0.3203,
+      "autobiographical_continuity": 0.6845,
+      "relational_continuity": 0.7647,
+      "viability_closure": 0.3325,
+      "substrate_resilience": 0.5942,
+      "reversibility": 0.7717,
+      "fork_control": 0.7546
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.3095,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6239,
+      "H5_EMBODIED_ENACTIVE": 0.0143,
+      "H6_RELATIONAL_NARRATIVE": 0.6689,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3428
+    },
+    "claim_distribution": {
+      "BRANCH_DESCENDANT": 0.108,
+      "COGNITIVE_TWIN": 0.8,
+      "PERSONA_EMULATION": 0.092
+    },
+    "gate_distribution": {
+      "ALLOW": 0.948,
+      "HOLD": 0.052
+    },
+    "mean_phenomenal_residual": 0.7881,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R04_SEMANTIC_CAUSAL_TWIN",
+    "route_name_cn": "DIKWP语义因果孪生",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6887,
+      "transform_fidelity": 0.7466,
+      "meta_rule_fidelity": 0.6026,
+      "causal_overlap": 0.1734,
+      "temporal_overlap": 0.2055,
+      "self_authorship": 0.6744,
+      "embodiment": 0.4825,
+      "valence_continuity": 0.6118,
+      "autobiographical_continuity": 0.5757,
+      "relational_continuity": 0.6728,
+      "viability_closure": 0.3779,
+      "substrate_resilience": 0.6663,
+      "reversibility": 0.8832,
+      "fork_control": 0.662
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.5517,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6527,
+      "H5_EMBODIED_ENACTIVE": 0.2712,
+      "H6_RELATIONAL_NARRATIVE": 0.6089,
+      "H7_PHENOMENAL_AGNOSTIC": 0.4377
+    },
+    "claim_distribution": {
+      "BRANCH_DESCENDANT": 0.916,
+      "COGNITIVE_TWIN": 0.08,
+      "PERSONA_EMULATION": 0.004
+    },
+    "gate_distribution": {
+      "ALLOW": 0.996,
+      "HOLD": 0.004
+    },
+    "mean_phenomenal_residual": 0.7294,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R05_EXOCORTEX",
+    "route_name_cn": "闭环个人外脑／扩展认知共我",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6494,
+      "transform_fidelity": 0.7118,
+      "meta_rule_fidelity": 0.5878,
+      "causal_overlap": 0.8011,
+      "temporal_overlap": 0.5674,
+      "self_authorship": 0.7619,
+      "embodiment": 0.5201,
+      "valence_continuity": 0.6371,
+      "autobiographical_continuity": 0.8168,
+      "relational_continuity": 0.6572,
+      "viability_closure": 0.3962,
+      "substrate_resilience": 0.6429,
+      "reversibility": 0.8402,
+      "fork_control": 0.6737
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.1889,
+      "H2_NEURAL_CAUSAL": 0.2511,
+      "H3_FUNCTIONAL_PROCESS": 0.6589,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6714,
+      "H5_EMBODIED_ENACTIVE": 0.5139,
+      "H6_RELATIONAL_NARRATIVE": 0.6995,
+      "H7_PHENOMENAL_AGNOSTIC": 0.6524
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.016,
+      "GENERATIVE_MEMORIAL": 0.012,
+      "HYBRID_COSELF": 0.972
+    },
+    "gate_distribution": {
+      "ALLOW": 0.984,
+      "HOLD": 0.008,
+      "REVIEW": 0.008
+    },
+    "mean_phenomenal_residual": 0.6199,
+    "loss_rate": 0.016
+  },
+  {
+    "route_id": "R06_BIDIRECTIONAL_NEUROPROSTHESIS",
+    "route_name_cn": "双向神经假体共我",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.5334,
+      "transform_fidelity": 0.6023,
+      "meta_rule_fidelity": 0.62,
+      "causal_overlap": 0.745,
+      "temporal_overlap": 0.7913,
+      "self_authorship": 0.6857,
+      "embodiment": 0.7682,
+      "valence_continuity": 0.5704,
+      "autobiographical_continuity": 0.7095,
+      "relational_continuity": 0.5441,
+      "viability_closure": 0.3976,
+      "substrate_resilience": 0.5491,
+      "reversibility": 0.7319,
+      "fork_control": 0.8817
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.7237,
+      "H2_NEURAL_CAUSAL": 0.6892,
+      "H3_FUNCTIONAL_PROCESS": 0.4611,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.2775,
+      "H5_EMBODIED_ENACTIVE": 0.6715,
+      "H6_RELATIONAL_NARRATIVE": 0.5634,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7025
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.048,
+      "GENERATIVE_MEMORIAL": 0.008,
+      "HYBRID_COSELF": 0.936,
+      "MIGRATION_CANDIDATE": 0.008
+    },
+    "gate_distribution": {
+      "ALLOW": 0.992,
+      "HOLD": 0.008
+    },
+    "mean_phenomenal_residual": 0.5792,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R07_GRADUAL_REPLACEMENT",
+    "route_name_cn": "渐进模块化神经功能替换",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.583,
+      "transform_fidelity": 0.6512,
+      "meta_rule_fidelity": 0.5324,
+      "causal_overlap": 0.7911,
+      "temporal_overlap": 0.539,
+      "self_authorship": 0.7318,
+      "embodiment": 0.806,
+      "valence_continuity": 0.6198,
+      "autobiographical_continuity": 0.754,
+      "relational_continuity": 0.5852,
+      "viability_closure": 0.7014,
+      "substrate_resilience": 0.5835,
+      "reversibility": 0.7642,
+      "fork_control": 0.6381
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.3385,
+      "H2_NEURAL_CAUSAL": 0.1183,
+      "H3_FUNCTIONAL_PROCESS": 0.5258,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.4693,
+      "H5_EMBODIED_ENACTIVE": 0.6849,
+      "H6_RELATIONAL_NARRATIVE": 0.6106,
+      "H7_PHENOMENAL_AGNOSTIC": 0.6805
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.056,
+      "HYBRID_COSELF": 0.944
+    },
+    "gate_distribution": {
+      "ALLOW": 0.988,
+      "HOLD": 0.012
+    },
+    "mean_phenomenal_residual": 0.5996,
+    "loss_rate": 0.012
+  },
+  {
+    "route_id": "R08_DYNAMIC_WBE",
+    "route_name_cn": "非破坏性全脑动态仿真与长期重叠",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.7256,
+      "transform_fidelity": 0.5591,
+      "meta_rule_fidelity": 0.5751,
+      "causal_overlap": 0.6105,
+      "temporal_overlap": 0.6475,
+      "self_authorship": 0.5586,
+      "embodiment": 0.6185,
+      "valence_continuity": 0.7459,
+      "autobiographical_continuity": 0.5931,
+      "relational_continuity": 0.7189,
+      "viability_closure": 0.5479,
+      "substrate_resilience": 0.7341,
+      "reversibility": 0.6415,
+      "fork_control": 0.7641
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.5254,
+      "H2_NEURAL_CAUSAL": 0.3851,
+      "H3_FUNCTIONAL_PROCESS": 0.2764,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.5126,
+      "H5_EMBODIED_ENACTIVE": 0.5955,
+      "H6_RELATIONAL_NARRATIVE": 0.6047,
+      "H7_PHENOMENAL_AGNOSTIC": 0.6366
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.244,
+      "HYBRID_COSELF": 0.56,
+      "PERSONA_EMULATION": 0.196
+    },
+    "gate_distribution": {
+      "ALLOW": 0.912,
+      "HOLD": 0.032,
+      "REVIEW": 0.056
+    },
+    "mean_phenomenal_residual": 0.6064,
+    "loss_rate": 0.016
+  },
+  {
+    "route_id": "R09_DESTRUCTIVE_SCAN_COPY",
+    "route_name_cn": "破坏性扫描后全脑复制",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6099,
+      "transform_fidelity": 0.4517,
+      "meta_rule_fidelity": 0.4656,
+      "causal_overlap": 0.1403,
+      "temporal_overlap": 0.1352,
+      "self_authorship": 0.6363,
+      "embodiment": 0.35,
+      "valence_continuity": 0.4709,
+      "autobiographical_continuity": 0.5027,
+      "relational_continuity": 0.5952,
+      "viability_closure": 0.4382,
+      "substrate_resilience": 0.6236,
+      "reversibility": 0.0865,
+      "fork_control": 0.5988
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0814,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.2908,
+      "H5_EMBODIED_ENACTIVE": 0.0459,
+      "H6_RELATIONAL_NARRATIVE": 0.4319,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3445
+    },
+    "claim_distribution": {
+      "BRANCH_DESCENDANT": 0.036,
+      "COGNITIVE_TWIN": 0.42,
+      "PERSONA_EMULATION": 0.544
+    },
+    "gate_distribution": {
+      "BLOCK": 0.972,
+      "REVIEW": 0.028
+    },
+    "mean_phenomenal_residual": 0.7911,
+    "loss_rate": 0.148
+  },
+  {
+    "route_id": "R10_PRESERVATION_EMULATION",
+    "route_name_cn": "脑结构保存后延迟仿真",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6378,
+      "transform_fidelity": 0.4632,
+      "meta_rule_fidelity": 0.4734,
+      "causal_overlap": 0.1265,
+      "temporal_overlap": 0.1276,
+      "self_authorship": 0.3934,
+      "embodiment": 0.4895,
+      "valence_continuity": 0.5928,
+      "autobiographical_continuity": 0.5177,
+      "relational_continuity": 0.6066,
+      "viability_closure": 0.3006,
+      "substrate_resilience": 0.6638,
+      "reversibility": 0.0836,
+      "fork_control": 0.6498
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.1062,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.326,
+      "H5_EMBODIED_ENACTIVE": 0.3063,
+      "H6_RELATIONAL_NARRATIVE": 0.4527,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3726
+    },
+    "claim_distribution": {
+      "BRANCH_DESCENDANT": 0.008,
+      "COGNITIVE_TWIN": 0.5,
+      "PERSONA_EMULATION": 0.492
+    },
+    "gate_distribution": {
+      "BLOCK": 0.984,
+      "REVIEW": 0.016
+    },
+    "mean_phenomenal_residual": 0.7593,
+    "loss_rate": 0.108
+  },
+  {
+    "route_id": "R11_COLLECTIVE_MIND",
+    "route_name_cn": "分布式人机集体心智",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6698,
+      "transform_fidelity": 0.7318,
+      "meta_rule_fidelity": 0.6082,
+      "causal_overlap": 0.8238,
+      "temporal_overlap": 0.5948,
+      "self_authorship": 0.7678,
+      "embodiment": 0.5343,
+      "valence_continuity": 0.656,
+      "autobiographical_continuity": 0.5335,
+      "relational_continuity": 0.7093,
+      "viability_closure": 0.7914,
+      "substrate_resilience": 0.6914,
+      "reversibility": 0.8204,
+      "fork_control": 0.6598
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.2888,
+      "H2_NEURAL_CAUSAL": 0.3718,
+      "H3_FUNCTIONAL_PROCESS": 0.6659,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6343,
+      "H5_EMBODIED_ENACTIVE": 0.543,
+      "H6_RELATIONAL_NARRATIVE": 0.5319,
+      "H7_PHENOMENAL_AGNOSTIC": 0.6477
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.016,
+      "HYBRID_COSELF": 0.312,
+      "INFORMATION_LIFE": 0.564,
+      "OPEN_ENDED_LINEAGE": 0.084,
+      "PERSONA_EMULATION": 0.024
+    },
+    "gate_distribution": {
+      "ALLOW": 0.988,
+      "HOLD": 0.012
+    },
+    "mean_phenomenal_residual": 0.608,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R12_INFORMATION_LIFE_LINEAGE",
+    "route_name_cn": "自主信息生命与开放式谱系",
+    "year": 2060,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.5835,
+      "transform_fidelity": 0.6529,
+      "meta_rule_fidelity": 0.5464,
+      "causal_overlap": 0.7575,
+      "temporal_overlap": 0.8108,
+      "self_authorship": 0.7394,
+      "embodiment": 0.7833,
+      "valence_continuity": 0.6026,
+      "autobiographical_continuity": 0.7483,
+      "relational_continuity": 0.5866,
+      "viability_closure": 0.7462,
+      "substrate_resilience": 0.6114,
+      "reversibility": 0.7308,
+      "fork_control": 0.8772
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.7309,
+      "H2_NEURAL_CAUSAL": 0.688,
+      "H3_FUNCTIONAL_PROCESS": 0.5488,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.4798,
+      "H5_EMBODIED_ENACTIVE": 0.6983,
+      "H6_RELATIONAL_NARRATIVE": 0.6432,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7175
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.04,
+      "HYBRID_COSELF": 0.356,
+      "INFORMATION_LIFE": 0.58,
+      "MIGRATION_CANDIDATE": 0.004,
+      "PERSONA_EMULATION": 0.02
+    },
+    "gate_distribution": {
+      "ALLOW": 0.984,
+      "HOLD": 0.008,
+      "REVIEW": 0.008
+    },
+    "mean_phenomenal_residual": 0.5781,
+    "loss_rate": 0.012
+  },
+  {
+    "route_id": "R01_ARCHIVE",
+    "route_name_cn": "多模态个人档案库",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6067,
+      "transform_fidelity": 0.5882,
+      "meta_rule_fidelity": 0.6053,
+      "causal_overlap": 0.1557,
+      "temporal_overlap": 0.1591,
+      "self_authorship": 0.5197,
+      "embodiment": 0.4615,
+      "valence_continuity": 0.3729,
+      "autobiographical_continuity": 0.6994,
+      "relational_continuity": 0.5093,
+      "viability_closure": 0.3437,
+      "substrate_resilience": 0.6235,
+      "reversibility": 0.785,
+      "fork_control": 0.8825
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.3282,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.4573,
+      "H5_EMBODIED_ENACTIVE": 0.0866,
+      "H6_RELATIONAL_NARRATIVE": 0.4251,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3724
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.028,
+      "GENERATIVE_MEMORIAL": 0.972
+    },
+    "gate_distribution": {
+      "ALLOW": 0.968,
+      "HOLD": 0.032
+    },
+    "mean_phenomenal_residual": 0.7715,
+    "loss_rate": 0.008
+  },
+  {
+    "route_id": "R02_MEMORIAL",
+    "route_name_cn": "生成式数字纪念体",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6434,
+      "transform_fidelity": 0.6834,
+      "meta_rule_fidelity": 0.5261,
+      "causal_overlap": 0.1717,
+      "temporal_overlap": 0.1762,
+      "self_authorship": 0.6267,
+      "embodiment": 0.5442,
+      "valence_continuity": 0.4597,
+      "autobiographical_continuity": 0.7993,
+      "relational_continuity": 0.6098,
+      "viability_closure": 0.3797,
+      "substrate_resilience": 0.6001,
+      "reversibility": 0.8227,
+      "fork_control": 0.5856
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.4113,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6336,
+      "H5_EMBODIED_ENACTIVE": 0.354,
+      "H6_RELATIONAL_NARRATIVE": 0.6222,
+      "H7_PHENOMENAL_AGNOSTIC": 0.4192
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.004,
+      "GENERATIVE_MEMORIAL": 0.996
+    },
+    "gate_distribution": {
+      "ALLOW": 0.98,
+      "HOLD": 0.016,
+      "REVIEW": 0.004
+    },
+    "mean_phenomenal_residual": 0.7555,
+    "loss_rate": 0.0
+  },
+  {
+    "route_id": "R03_PERSONA_TWIN",
+    "route_name_cn": "行为人格数字孪生",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.8967,
+      "transform_fidelity": 0.6865,
+      "meta_rule_fidelity": 0.7053,
+      "causal_overlap": 0.177,
+      "temporal_overlap": 0.1839,
+      "self_authorship": 0.5893,
+      "embodiment": 0.5203,
+      "valence_continuity": 0.4228,
+      "autobiographical_continuity": 0.7433,
+      "relational_continuity": 0.8864,
+      "viability_closure": 0.4047,
+      "substrate_resilience": 0.624,
+      "reversibility": 0.7208,
+      "fork_control": 0.8293
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.5585,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.754,
+      "H5_EMBODIED_ENACTIVE": 0.2355,
+      "H6_RELATIONAL_NARRATIVE": 0.7574,
+      "H7_PHENOMENAL_AGNOSTIC": 0.4203
+    },
+    "claim_distribution": {
+      "BRANCH_DESCENDANT": 0.668,
+      "COGNITIVE_TWIN": 0.316,
+      "PERSONA_EMULATION": 0.016
+    },
+    "gate_distribution": {
+      "ALLOW": 0.992,
+      "HOLD": 0.008
+    },
+    "mean_phenomenal_residual": 0.7413,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R04_SEMANTIC_CAUSAL_TWIN",
+    "route_name_cn": "DIKWP语义因果孪生",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.7312,
+      "transform_fidelity": 0.8015,
+      "meta_rule_fidelity": 0.6703,
+      "causal_overlap": 0.1917,
+      "temporal_overlap": 0.2023,
+      "self_authorship": 0.7884,
+      "embodiment": 0.5817,
+      "valence_continuity": 0.7356,
+      "autobiographical_continuity": 0.5777,
+      "relational_continuity": 0.7313,
+      "viability_closure": 0.429,
+      "substrate_resilience": 0.6975,
+      "reversibility": 0.8793,
+      "fork_control": 0.6694
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.616,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7102,
+      "H5_EMBODIED_ENACTIVE": 0.52,
+      "H6_RELATIONAL_NARRATIVE": 0.6466,
+      "H7_PHENOMENAL_AGNOSTIC": 0.499
+    },
+    "claim_distribution": {
+      "BRANCH_DESCENDANT": 0.996,
+      "COGNITIVE_TWIN": 0.004
+    },
+    "gate_distribution": {
+      "ALLOW": 1.0
+    },
+    "mean_phenomenal_residual": 0.6912,
+    "loss_rate": 0.0
+  },
+  {
+    "route_id": "R05_EXOCORTEX",
+    "route_name_cn": "闭环个人外脑／扩展认知共我",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.7098,
+      "transform_fidelity": 0.7827,
+      "meta_rule_fidelity": 0.6571,
+      "causal_overlap": 0.9253,
+      "temporal_overlap": 0.6282,
+      "self_authorship": 0.8771,
+      "embodiment": 0.5832,
+      "valence_continuity": 0.7469,
+      "autobiographical_continuity": 0.9154,
+      "relational_continuity": 0.7181,
+      "viability_closure": 0.437,
+      "substrate_resilience": 0.6817,
+      "reversibility": 0.8659,
+      "fork_control": 0.6643
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.5205,
+      "H2_NEURAL_CAUSAL": 0.5319,
+      "H3_FUNCTIONAL_PROCESS": 0.7757,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7638,
+      "H5_EMBODIED_ENACTIVE": 0.7033,
+      "H6_RELATIONAL_NARRATIVE": 0.7699,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7431
+    },
+    "claim_distribution": {
+      "GENERATIVE_MEMORIAL": 0.004,
+      "HYBRID_COSELF": 0.956,
+      "MIGRATION_CANDIDATE": 0.04
+    },
+    "gate_distribution": {
+      "ALLOW": 1.0
+    },
+    "mean_phenomenal_residual": 0.57,
+    "loss_rate": 0.0
+  },
+  {
+    "route_id": "R06_BIDIRECTIONAL_NEUROPROSTHESIS",
+    "route_name_cn": "双向神经假体共我",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.5898,
+      "transform_fidelity": 0.6611,
+      "meta_rule_fidelity": 0.6786,
+      "causal_overlap": 0.8192,
+      "temporal_overlap": 0.8733,
+      "self_authorship": 0.7659,
+      "embodiment": 0.8336,
+      "valence_continuity": 0.6315,
+      "autobiographical_continuity": 0.7988,
+      "relational_continuity": 0.593,
+      "viability_closure": 0.4322,
+      "substrate_resilience": 0.5677,
+      "reversibility": 0.7382,
+      "fork_control": 0.9008
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.7864,
+      "H2_NEURAL_CAUSAL": 0.7806,
+      "H3_FUNCTIONAL_PROCESS": 0.6914,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.5422,
+      "H5_EMBODIED_ENACTIVE": 0.739,
+      "H6_RELATIONAL_NARRATIVE": 0.6838,
+      "H7_PHENOMENAL_AGNOSTIC": 0.774
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.028,
+      "HYBRID_COSELF": 0.8,
+      "MIGRATION_CANDIDATE": 0.172
+    },
+    "gate_distribution": {
+      "ALLOW": 0.984,
+      "HOLD": 0.012,
+      "REVIEW": 0.004
+    },
+    "mean_phenomenal_residual": 0.54,
+    "loss_rate": 0.016
+  },
+  {
+    "route_id": "R07_GRADUAL_REPLACEMENT",
+    "route_name_cn": "渐进模块化神经功能替换",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6514,
+      "transform_fidelity": 0.7238,
+      "meta_rule_fidelity": 0.6147,
+      "causal_overlap": 0.8927,
+      "temporal_overlap": 0.5734,
+      "self_authorship": 0.8328,
+      "embodiment": 0.9052,
+      "valence_continuity": 0.6982,
+      "autobiographical_continuity": 0.8599,
+      "relational_continuity": 0.6612,
+      "viability_closure": 0.8211,
+      "substrate_resilience": 0.6333,
+      "reversibility": 0.7973,
+      "fork_control": 0.6101
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.5216,
+      "H2_NEURAL_CAUSAL": 0.2563,
+      "H3_FUNCTIONAL_PROCESS": 0.7175,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6753,
+      "H5_EMBODIED_ENACTIVE": 0.7892,
+      "H6_RELATIONAL_NARRATIVE": 0.716,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7634
+    },
+    "claim_distribution": {
+      "DATA_ARCHIVE": 0.004,
+      "HYBRID_COSELF": 0.992,
+      "MIGRATION_CANDIDATE": 0.004
+    },
+    "gate_distribution": {
+      "ALLOW": 0.996,
+      "HOLD": 0.004
+    },
+    "mean_phenomenal_residual": 0.5534,
+    "loss_rate": 0.004
+  },
+  {
+    "route_id": "R08_DYNAMIC_WBE",
+    "route_name_cn": "非破坏性全脑动态仿真与长期重叠",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.8309,
+      "transform_fidelity": 0.6298,
+      "meta_rule_fidelity": 0.6487,
+      "causal_overlap": 0.7026,
+      "temporal_overlap": 0.7474,
+      "self_authorship": 0.6451,
+      "embodiment": 0.7171,
+      "valence_continuity": 0.8687,
+      "autobiographical_continuity": 0.6788,
+      "relational_continuity": 0.8313,
+      "viability_closure": 0.633,
+      "substrate_resilience": 0.8155,
+      "reversibility": 0.6352,
+      "fork_control": 0.7953
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.7163,
+      "H2_NEURAL_CAUSAL": 0.6506,
+      "H3_FUNCTIONAL_PROCESS": 0.5566,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6936,
+      "H5_EMBODIED_ENACTIVE": 0.7263,
+      "H6_RELATIONAL_NARRATIVE": 0.7418,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7346
+    },
+    "claim_distribution": {
+      "BRANCH_DESCENDANT": 0.004,
+      "COGNITIVE_TWIN": 0.076,
+      "HYBRID_COSELF": 0.868,
+      "MIGRATION_CANDIDATE": 0.028,
+      "PERSONA_EMULATION": 0.024
+    },
+    "gate_distribution": {
+      "ALLOW": 0.948,
+      "HOLD": 0.008,
+      "REVIEW": 0.044
+    },
+    "mean_phenomenal_residual": 0.5493,
+    "loss_rate": 0.0
+  },
+  {
+    "route_id": "R09_DESTRUCTIVE_SCAN_COPY",
+    "route_name_cn": "破坏性扫描后全脑复制",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.7286,
+      "transform_fidelity": 0.5397,
+      "meta_rule_fidelity": 0.556,
+      "causal_overlap": 0.1719,
+      "temporal_overlap": 0.1747,
+      "self_authorship": 0.7951,
+      "embodiment": 0.4388,
+      "valence_continuity": 0.5907,
+      "autobiographical_continuity": 0.5877,
+      "relational_continuity": 0.7362,
+      "viability_closure": 0.5426,
+      "substrate_resilience": 0.7087,
+      "reversibility": 0.1049,
+      "fork_control": 0.6758
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.283,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.5471,
+      "H5_EMBODIED_ENACTIVE": 0.2277,
+      "H6_RELATIONAL_NARRATIVE": 0.6119,
+      "H7_PHENOMENAL_AGNOSTIC": 0.4257
+    },
+    "claim_distribution": {
+      "BRANCH_DESCENDANT": 0.176,
+      "COGNITIVE_TWIN": 0.612,
+      "PERSONA_EMULATION": 0.212
+    },
+    "gate_distribution": {
+      "BLOCK": 0.96,
+      "REVIEW": 0.04
+    },
+    "mean_phenomenal_residual": 0.7462,
+    "loss_rate": 0.096
+  },
+  {
+    "route_id": "R10_PRESERVATION_EMULATION",
+    "route_name_cn": "脑结构保存后延迟仿真",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.7436,
+      "transform_fidelity": 0.5477,
+      "meta_rule_fidelity": 0.5645,
+      "causal_overlap": 0.1613,
+      "temporal_overlap": 0.1608,
+      "self_authorship": 0.4808,
+      "embodiment": 0.6088,
+      "valence_continuity": 0.7464,
+      "autobiographical_continuity": 0.6027,
+      "relational_continuity": 0.732,
+      "viability_closure": 0.3629,
+      "substrate_resilience": 0.7309,
+      "reversibility": 0.0934,
+      "fork_control": 0.7135
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.3246,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.545,
+      "H5_EMBODIED_ENACTIVE": 0.4502,
+      "H6_RELATIONAL_NARRATIVE": 0.5809,
+      "H7_PHENOMENAL_AGNOSTIC": 0.46
+    },
+    "claim_distribution": {
+      "BRANCH_DESCENDANT": 0.216,
+      "COGNITIVE_TWIN": 0.556,
+      "PERSONA_EMULATION": 0.228
+    },
+    "gate_distribution": {
+      "BLOCK": 0.964,
+      "REVIEW": 0.036
+    },
+    "mean_phenomenal_residual": 0.7064,
+    "loss_rate": 0.104
+  },
+  {
+    "route_id": "R11_COLLECTIVE_MIND",
+    "route_name_cn": "分布式人机集体心智",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.7441,
+      "transform_fidelity": 0.8172,
+      "meta_rule_fidelity": 0.7027,
+      "causal_overlap": 0.9517,
+      "temporal_overlap": 0.6603,
+      "self_authorship": 0.9063,
+      "embodiment": 0.6209,
+      "valence_continuity": 0.7782,
+      "autobiographical_continuity": 0.5884,
+      "relational_continuity": 0.7573,
+      "viability_closure": 0.9017,
+      "substrate_resilience": 0.7273,
+      "reversibility": 0.8895,
+      "fork_control": 0.6861
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.653,
+      "H2_NEURAL_CAUSAL": 0.7116,
+      "H3_FUNCTIONAL_PROCESS": 0.785,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7281,
+      "H5_EMBODIED_ENACTIVE": 0.7704,
+      "H6_RELATIONAL_NARRATIVE": 0.7017,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7474
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.004,
+      "HYBRID_COSELF": 0.012,
+      "INFORMATION_LIFE": 0.644,
+      "OPEN_ENDED_LINEAGE": 0.328,
+      "PERSONA_EMULATION": 0.012
+    },
+    "gate_distribution": {
+      "ALLOW": 0.992,
+      "HOLD": 0.004,
+      "REVIEW": 0.004
+    },
+    "mean_phenomenal_residual": 0.5498,
+    "loss_rate": 0.008
+  },
+  {
+    "route_id": "R12_INFORMATION_LIFE_LINEAGE",
+    "route_name_cn": "自主信息生命与开放式谱系",
+    "year": 2100,
+    "runs": 250,
+    "mean_axes": {
+      "content_fidelity": 0.6227,
+      "transform_fidelity": 0.6959,
+      "meta_rule_fidelity": 0.585,
+      "causal_overlap": 0.8613,
+      "temporal_overlap": 0.9069,
+      "self_authorship": 0.8076,
+      "embodiment": 0.8669,
+      "valence_continuity": 0.6661,
+      "autobiographical_continuity": 0.8259,
+      "relational_continuity": 0.6281,
+      "viability_closure": 0.7967,
+      "substrate_resilience": 0.6043,
+      "reversibility": 0.7619,
+      "fork_control": 0.9228
+    },
+    "mean_hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.8187,
+      "H2_NEURAL_CAUSAL": 0.8021,
+      "H3_FUNCTIONAL_PROCESS": 0.7111,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6402,
+      "H5_EMBODIED_ENACTIVE": 0.7844,
+      "H6_RELATIONAL_NARRATIVE": 0.7293,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7967
+    },
+    "claim_distribution": {
+      "COGNITIVE_TWIN": 0.004,
+      "HYBRID_COSELF": 0.068,
+      "INFORMATION_LIFE": 0.892,
+      "MIGRATION_CANDIDATE": 0.012,
+      "OPEN_ENDED_LINEAGE": 0.004,
+      "PERSONA_EMULATION": 0.02
+    },
+    "gate_distribution": {
+      "ALLOW": 0.984,
+      "HOLD": 0.012,
+      "REVIEW": 0.004
+    },
+    "mean_phenomenal_residual": 0.5343,
+    "loss_rate": 0.016
+  }
+]

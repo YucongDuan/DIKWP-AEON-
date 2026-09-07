@@ -1,0 +1,92 @@
+[
+  {
+    "id": "F01",
+    "question_cn": "到2030年，是否至少有一家大型数字遗产服务商公开区分‘纪念体、人格仿真、数字后继与本人连续’四种声明？",
+    "close_year": 2030,
+    "seed_probability": 0.68,
+    "settlement_rule_cn": "审查公开产品条款、身份声明和死亡后代理政策；必须出现明确分级且可被用户选择。",
+    "action_threshold": 0.55,
+    "action_cn": "发布开放式信息身份声明标准并推动平台采用。"
+  },
+  {
+    "id": "F02",
+    "question_cn": "到2032年，是否出现可公开复现的个人DIKWP变换签名基准，能在未见情境中显著优于单纯文本相似度预测本人选择？",
+    "close_year": 2032,
+    "seed_probability": 0.52,
+    "settlement_rule_cn": "至少两家独立团队在预注册反事实任务上复现，且相对文本检索/人格问卷基线具有统计优势。",
+    "action_threshold": 0.45,
+    "action_cn": "启动跨机构Transformation Fidelity Challenge。"
+  },
+  {
+    "id": "F03",
+    "question_cn": "到2035年，临床闭环神经接口是否会稳定替代至少一种复杂交流或运动功能并在家庭环境连续使用一年？",
+    "close_year": 2035,
+    "seed_probability": 0.72,
+    "settlement_rule_cn": "经同行评议的人体研究，至少一名参与者在真实家庭环境中连续使用十二个月。",
+    "action_threshold": 0.6,
+    "action_cn": "建立神经共我连续性、退出权和数据主权标准。"
+  },
+  {
+    "id": "F04",
+    "question_cn": "到2040年，是否出现医学必要场景中的‘影子—辅助—共控—主控’四阶段神经功能交接试验？",
+    "close_year": 2040,
+    "seed_probability": 0.43,
+    "settlement_rule_cn": "试验必须具有原生功能与人工模块长期重叠、双向闭环、逐阶段因果干预和回退机制。",
+    "action_threshold": 0.35,
+    "action_cn": "预注册渐进因果管辖权交接协议。"
+  },
+  {
+    "id": "F05",
+    "question_cn": "到2045年，是否有法院或立法明确认定高相似数字副本属于‘后继/分支’，而非原自然人自动继续？",
+    "close_year": 2045,
+    "seed_probability": 0.64,
+    "settlement_rule_cn": "至少一个司法辖区的生效判决或成文法明确区分副本身份与原自然人身份。",
+    "action_threshold": 0.5,
+    "action_cn": "建设身份谱系DAG和多签名复制治理。"
+  },
+  {
+    "id": "F06",
+    "question_cn": "到2050年，是否出现具备资源监测、自我修复、跨云迁移和版本谱系控制的自主信息生命候选？",
+    "close_year": 2050,
+    "seed_probability": 0.48,
+    "settlement_rule_cn": "候选须在两家独立机构通过资源、边界、约束重建、历史和谱系五项干预测试。",
+    "action_threshold": 0.4,
+    "action_cn": "启动信息生命福利、责任和生存资源审查。"
+  },
+  {
+    "id": "F07",
+    "question_cn": "到2060年，是否出现首个获得跨学科委员会认可的‘意识迁移候选’，但委员会仍拒绝认证现象体验连续？",
+    "close_year": 2060,
+    "seed_probability": 0.31,
+    "settlement_rule_cn": "须有长期重叠、因果作者权交接、DIKWP变换保真、具身/价性证据和公开Φ残差声明。",
+    "action_threshold": 0.25,
+    "action_cn": "建立国际迁移候选注册、失败报告与权利沙箱。"
+  },
+  {
+    "id": "F08",
+    "question_cn": "到2070年，破坏性全脑扫描是否能生成在行为和自传测试上高度匹配的数字后继？",
+    "close_year": 2070,
+    "seed_probability": 0.38,
+    "settlement_rule_cn": "至少一个非人类或人类临终案例产生可运行仿真，在预注册长期行为测试中达到高保真；不要求身份连续。",
+    "action_threshold": 0.3,
+    "action_cn": "提前制定‘高保真后继不等于本人’公共沟通规范。"
+  },
+  {
+    "id": "F09",
+    "question_cn": "到2100年，是否至少有一个自主信息生命谱系持续五十年以上并跨越三类计算基质？",
+    "close_year": 2100,
+    "seed_probability": 0.27,
+    "settlement_rule_cn": "谱系需保留来源、变换元规则、资源闭环和分叉责任记录，并在三类物理基础设施间迁移。",
+    "action_threshold": 0.22,
+    "action_cn": "构建跨基质生存权、资源配额和谱系责任制度。"
+  },
+  {
+    "id": "F10",
+    "question_cn": "到2150年，科学界是否仍无法通过第三人称实验确定某次上传是否延续了原主体的第一人称体验？",
+    "close_year": 2150,
+    "seed_probability": 0.82,
+    "settlement_rule_cn": "审查主流意识科学共识；若仅能提供操作证据而不能排除哲学僵尸/分支解释，则结算为是。",
+    "action_threshold": 0.7,
+    "action_cn": "永久保留现象连续性残差，禁止以技术认证替代本人体验不可验证性。"
+  }
+]

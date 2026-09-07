@@ -1,0 +1,177 @@
+[
+  {
+    "source": "D",
+    "target": "D",
+    "name_cn": "数据到数据",
+    "description_cn": "在同类数据资源内部进行校正、分裂、合并、压缩或版本更新。",
+    "code": "D->D"
+  },
+  {
+    "source": "D",
+    "target": "I",
+    "name_cn": "数据到信息",
+    "description_cn": "将数据资源在特定观察者、语境和尺度下转换为信息资源。",
+    "code": "D->I"
+  },
+  {
+    "source": "D",
+    "target": "K",
+    "name_cn": "数据到知识",
+    "description_cn": "将数据资源在特定观察者、语境和尺度下转换为知识资源。",
+    "code": "D->K"
+  },
+  {
+    "source": "D",
+    "target": "W",
+    "name_cn": "数据到智慧/价值",
+    "description_cn": "将数据资源在特定观察者、语境和尺度下转换为智慧/价值资源。",
+    "code": "D->W"
+  },
+  {
+    "source": "D",
+    "target": "P",
+    "name_cn": "数据到目的",
+    "description_cn": "由行为和生理数据提出候选目的，但必须保留投射风险。",
+    "code": "D->P"
+  },
+  {
+    "source": "I",
+    "target": "D",
+    "name_cn": "信息到数据",
+    "description_cn": "将信息资源在特定观察者、语境和尺度下转换为数据资源。",
+    "code": "I->D"
+  },
+  {
+    "source": "I",
+    "target": "I",
+    "name_cn": "信息到信息",
+    "description_cn": "在同类信息资源内部进行校正、分裂、合并、压缩或版本更新。",
+    "code": "I->I"
+  },
+  {
+    "source": "I",
+    "target": "K",
+    "name_cn": "信息到知识",
+    "description_cn": "从稳定关系构建可检验的因果或预测模型。",
+    "code": "I->K"
+  },
+  {
+    "source": "I",
+    "target": "W",
+    "name_cn": "信息到智慧/价值",
+    "description_cn": "将信息资源在特定观察者、语境和尺度下转换为智慧/价值资源。",
+    "code": "I->W"
+  },
+  {
+    "source": "I",
+    "target": "P",
+    "name_cn": "信息到目的",
+    "description_cn": "把未解释的结构差异编译为研究目的或行动请求。",
+    "code": "I->P"
+  },
+  {
+    "source": "K",
+    "target": "D",
+    "name_cn": "知识到数据",
+    "description_cn": "知识提出新的实验、传感器和判别数据。",
+    "code": "K->D"
+  },
+  {
+    "source": "K",
+    "target": "I",
+    "name_cn": "知识到信息",
+    "description_cn": "从因果模型导出可检验的关系、特征与差异。",
+    "code": "K->I"
+  },
+  {
+    "source": "K",
+    "target": "K",
+    "name_cn": "知识到知识",
+    "description_cn": "在同类知识资源内部进行校正、分裂、合并、压缩或版本更新。",
+    "code": "K->K"
+  },
+  {
+    "source": "K",
+    "target": "W",
+    "name_cn": "知识到智慧/价值",
+    "description_cn": "将知识资源在特定观察者、语境和尺度下转换为智慧/价值资源。",
+    "code": "K->W"
+  },
+  {
+    "source": "K",
+    "target": "P",
+    "name_cn": "知识到目的",
+    "description_cn": "知识模型为目的提供可行路径与边界条件。",
+    "code": "K->P"
+  },
+  {
+    "source": "W",
+    "target": "D",
+    "name_cn": "智慧/价值到数据",
+    "description_cn": "价值和福利要求新增观测、损害与胁迫指标。",
+    "code": "W->D"
+  },
+  {
+    "source": "W",
+    "target": "I",
+    "name_cn": "智慧/价值到信息",
+    "description_cn": "将智慧/价值资源在特定观察者、语境和尺度下转换为信息资源。",
+    "code": "W->I"
+  },
+  {
+    "source": "W",
+    "target": "K",
+    "name_cn": "智慧/价值到知识",
+    "description_cn": "将智慧/价值资源在特定观察者、语境和尺度下转换为知识资源。",
+    "code": "W->K"
+  },
+  {
+    "source": "W",
+    "target": "W",
+    "name_cn": "智慧/价值到智慧/价值",
+    "description_cn": "在同类智慧/价值资源内部进行校正、分裂、合并、压缩或版本更新。",
+    "code": "W->W"
+  },
+  {
+    "source": "W",
+    "target": "P",
+    "name_cn": "智慧/价值到目的",
+    "description_cn": "价值冲突暂停、拆分、重写或撤销既有目的。",
+    "code": "W->P"
+  },
+  {
+    "source": "P",
+    "target": "D",
+    "name_cn": "目的到数据",
+    "description_cn": "目的选择应采集、忽略或重新测量的数据。",
+    "code": "P->D"
+  },
+  {
+    "source": "P",
+    "target": "I",
+    "name_cn": "目的到信息",
+    "description_cn": "将目的资源在特定观察者、语境和尺度下转换为信息资源。",
+    "code": "P->I"
+  },
+  {
+    "source": "P",
+    "target": "K",
+    "name_cn": "目的到知识",
+    "description_cn": "目的决定建立何种知识模型与反事实。",
+    "code": "P->K"
+  },
+  {
+    "source": "P",
+    "target": "W",
+    "name_cn": "目的到智慧/价值",
+    "description_cn": "目的暴露长期后果、受益者、受损者与不可逆性。",
+    "code": "P->W"
+  },
+  {
+    "source": "P",
+    "target": "P",
+    "name_cn": "目的到目的",
+    "description_cn": "在同类目的资源内部进行校正、分裂、合并、压缩或版本更新。",
+    "code": "P->P"
+  }
+]

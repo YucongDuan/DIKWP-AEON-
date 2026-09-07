@@ -1,0 +1,16 @@
+{
+  "system": "DIKWP-AEON2",
+  "version": "1.0.0",
+  "seed": 7162026,
+  "runs_per_route_year": 250,
+  "routes": 12,
+  "years": [
+    2030,
+    2040,
+    2060,
+    2100
+  ],
+  "total_trials": 12000,
+  "dikwp_primitive_transformations": 25,
+  "phenomenal_continuity_certification": "PROHIBITED_BY_DESIGN"
+}

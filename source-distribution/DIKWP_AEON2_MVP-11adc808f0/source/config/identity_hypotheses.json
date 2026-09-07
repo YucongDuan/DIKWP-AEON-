@@ -1,0 +1,126 @@
+[
+  {
+    "id": "H1_BIOLOGICAL_ORGANISM",
+    "name_cn": "生物有机体连续假说",
+    "weights": {
+      "embodiment": 0.28,
+      "temporal_overlap": 0.20,
+      "causal_overlap": 0.20,
+      "valence_continuity": 0.12,
+      "autobiographical_continuity": 0.08,
+      "relational_continuity": 0.05,
+      "reversibility": 0.07
+    },
+    "hard_requirements": {
+      "embodiment": 0.55,
+      "temporal_overlap": 0.55
+    },
+    "description": "同一生物有机体、代谢与神经过程继续存在；纯信息复制不能满足。"
+  },
+  {
+    "id": "H2_NEURAL_CAUSAL",
+    "name_cn": "神经因果连续假说",
+    "weights": {
+      "causal_overlap": 0.32,
+      "temporal_overlap": 0.24,
+      "embodiment": 0.12,
+      "transform_fidelity": 0.10,
+      "meta_rule_fidelity": 0.08,
+      "valence_continuity": 0.08,
+      "reversibility": 0.06
+    },
+    "hard_requirements": {
+      "causal_overlap": 0.60,
+      "temporal_overlap": 0.60
+    },
+    "description": "关键在于原有神经因果链逐步把下一状态生成权交给新基质。"
+  },
+  {
+    "id": "H3_FUNCTIONAL_PROCESS",
+    "name_cn": "功能—过程连续假说",
+    "weights": {
+      "transform_fidelity": 0.26,
+      "meta_rule_fidelity": 0.20,
+      "self_authorship": 0.18,
+      "causal_overlap": 0.12,
+      "temporal_overlap": 0.10,
+      "autobiographical_continuity": 0.08,
+      "relational_continuity": 0.06
+    },
+    "hard_requirements": {
+      "transform_fidelity": 0.58,
+      "meta_rule_fidelity": 0.48
+    },
+    "description": "同一身份由动态生成规则与自我修订过程维持，而非由固定材料维持。"
+  },
+  {
+    "id": "H4_SEMANTIC_PSYCHOLOGICAL",
+    "name_cn": "心理—语义连续假说",
+    "weights": {
+      "content_fidelity": 0.20,
+      "transform_fidelity": 0.22,
+      "meta_rule_fidelity": 0.16,
+      "autobiographical_continuity": 0.18,
+      "relational_continuity": 0.10,
+      "self_authorship": 0.08,
+      "fork_control": 0.06
+    },
+    "hard_requirements": {
+      "content_fidelity": 0.55,
+      "transform_fidelity": 0.50
+    },
+    "description": "记忆、人格、价值、目的和DIKWP变换方式形成心理连续。"
+  },
+  {
+    "id": "H5_EMBODIED_ENACTIVE",
+    "name_cn": "具身—行动连续假说",
+    "weights": {
+      "embodiment": 0.24,
+      "valence_continuity": 0.18,
+      "causal_overlap": 0.16,
+      "self_authorship": 0.14,
+      "temporal_overlap": 0.10,
+      "transform_fidelity": 0.08,
+      "relational_continuity": 0.06,
+      "viability_closure": 0.04
+    },
+    "hard_requirements": {
+      "embodiment": 0.48,
+      "valence_continuity": 0.42
+    },
+    "description": "主体在身体—环境闭环中形成；去具身副本不能自动继承原体验。"
+  },
+  {
+    "id": "H6_RELATIONAL_NARRATIVE",
+    "name_cn": "关系—叙事连续假说",
+    "weights": {
+      "relational_continuity": 0.30,
+      "autobiographical_continuity": 0.22,
+      "content_fidelity": 0.12,
+      "transform_fidelity": 0.10,
+      "self_authorship": 0.10,
+      "fork_control": 0.10,
+      "temporal_overlap": 0.06
+    },
+    "hard_requirements": {
+      "relational_continuity": 0.48,
+      "autobiographical_continuity": 0.48
+    },
+    "description": "身份在承诺、共同历史、他者承认和社会责任中延续。"
+  },
+  {
+    "id": "H7_PHENOMENAL_AGNOSTIC",
+    "name_cn": "现象体验不可证残差假说",
+    "weights": {
+      "valence_continuity": 0.20,
+      "embodiment": 0.18,
+      "causal_overlap": 0.18,
+      "temporal_overlap": 0.18,
+      "meta_rule_fidelity": 0.10,
+      "self_authorship": 0.08,
+      "autobiographical_continuity": 0.08
+    },
+    "hard_requirements": {},
+    "description": "可累计意识相关证据，但永远不把第三人称相似性升级为第一人称连续性的逻辑证明。"
+  }
+]

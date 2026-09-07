@@ -1,0 +1,110 @@
+[
+  {
+    "stage_id": "S0_BASELINE",
+    "stage_name_cn": "原生基线",
+    "artificial_authority": 0.0,
+    "causal_overlap": 0.16,
+    "temporal_overlap": 0.22,
+    "transform_fidelity": 0.38,
+    "meta_rule_fidelity": 0.27,
+    "reversibility": 0.98,
+    "self_authorship": 0.34,
+    "migration_candidate": false,
+    "phenomenal_residual": 0.855,
+    "requirements_cn": [
+      "建立本人DIKWP变换签名",
+      "记录身体、价性、记忆与关系基线",
+      "完成授权和撤回机制"
+    ]
+  },
+  {
+    "stage_id": "S1_SHADOW",
+    "stage_name_cn": "影子预测",
+    "artificial_authority": 0.0,
+    "causal_overlap": 0.38,
+    "temporal_overlap": 0.36,
+    "transform_fidelity": 0.48,
+    "meta_rule_fidelity": 0.375,
+    "reversibility": 0.89,
+    "self_authorship": 0.455,
+    "migration_candidate": false,
+    "phenomenal_residual": 0.814,
+    "requirements_cn": [
+      "人工模块只预测不执行",
+      "在未见情境检验变换保真",
+      "记录不一致而不覆盖本人"
+    ]
+  },
+  {
+    "stage_id": "S2_ASSIST",
+    "stage_name_cn": "辅助建议",
+    "artificial_authority": 0.2,
+    "causal_overlap": 0.6,
+    "temporal_overlap": 0.5,
+    "transform_fidelity": 0.58,
+    "meta_rule_fidelity": 0.48,
+    "reversibility": 0.8,
+    "self_authorship": 0.57,
+    "migration_candidate": false,
+    "phenomenal_residual": 0.773,
+    "requirements_cn": [
+      "本人逐项批准",
+      "双向反馈改变模块",
+      "可即时关闭并恢复原生功能"
+    ]
+  },
+  {
+    "stage_id": "S3_CO_CONTROL",
+    "stage_name_cn": "共控",
+    "artificial_authority": 0.5,
+    "causal_overlap": 0.82,
+    "temporal_overlap": 0.64,
+    "transform_fidelity": 0.68,
+    "meta_rule_fidelity": 0.585,
+    "reversibility": 0.71,
+    "self_authorship": 0.685,
+    "migration_candidate": false,
+    "phenomenal_residual": 0.731,
+    "requirements_cn": [
+      "原生与人工模块同时对下一状态有因果作用",
+      "实施选择性消融和延迟干预",
+      "检测价值、价性和身份漂移"
+    ]
+  },
+  {
+    "stage_id": "S4_PRIMARY",
+    "stage_name_cn": "人工主控",
+    "artificial_authority": 0.8,
+    "causal_overlap": 0.78,
+    "temporal_overlap": 0.78,
+    "transform_fidelity": 0.78,
+    "meta_rule_fidelity": 0.69,
+    "reversibility": 0.62,
+    "self_authorship": 0.8,
+    "migration_candidate": true,
+    "phenomenal_residual": 0.711,
+    "requirements_cn": [
+      "人工模块承担主要功能",
+      "原生系统保持监督和否决",
+      "跨月验证关系、承诺和自传连续"
+    ]
+  },
+  {
+    "stage_id": "S5_AUDITED_RETIREMENT",
+    "stage_name_cn": "审计退役",
+    "artificial_authority": 0.95,
+    "causal_overlap": 0.68,
+    "temporal_overlap": 0.92,
+    "transform_fidelity": 0.88,
+    "meta_rule_fidelity": 0.795,
+    "reversibility": 0.53,
+    "self_authorship": 0.91,
+    "migration_candidate": false,
+    "phenomenal_residual": 0.695,
+    "requirements_cn": [
+      "仅在医学必要或不可逆退化时考虑",
+      "独立委员会确认分叉披露与责任继承",
+      "仍不得宣称已证明现象体验连续"
+    ]
+  }
+]

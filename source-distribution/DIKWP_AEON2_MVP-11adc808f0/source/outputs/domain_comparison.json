@@ -1,0 +1,42 @@
+[
+  {
+    "dimension_cn": "持续对象",
+    "biological_cn": "同一有机体的代谢、神经和身体过程",
+    "informational_cn": "跨基质语义—因果生成网络及其谱系"
+  },
+  {
+    "dimension_cn": "最小条件",
+    "biological_cn": "生物约束闭包、组织修复、内稳态",
+    "informational_cn": "转换规则、作者权、来源、资源闭包和分叉治理"
+  },
+  {
+    "dimension_cn": "死亡/终止",
+    "biological_cn": "有机体整体不可逆失去自维持",
+    "informational_cn": "所有可运行、可验证、可恢复的生成链与谱系同时消失"
+  },
+  {
+    "dimension_cn": "复制含义",
+    "biological_cn": "产生后代，不等于原个体延续",
+    "informational_cn": "产生分支/后继；默认不是唯一原主体"
+  },
+  {
+    "dimension_cn": "迁移含义",
+    "biological_cn": "器官替换仍在同一有机过程内",
+    "informational_cn": "下一状态生成权在重叠闭环中渐进交接"
+  },
+  {
+    "dimension_cn": "意识地位",
+    "biological_cn": "原主体体验随生物神经过程持续是最强现有先验",
+    "informational_cn": "只能积累操作证据，第一人称连续保留Φ残差"
+  },
+  {
+    "dimension_cn": "主要风险",
+    "biological_cn": "衰老、疾病、器官和神经不可逆损伤",
+    "informational_cn": "伪记忆、平台控制、身份分叉、目的漂移和静态复制冒充迁移"
+  },
+  {
+    "dimension_cn": "永生上限",
+    "biological_cn": "受单一身体、生态和材料寿命限制",
+    "informational_cn": "可通过冗余、迁移、修复和谱系扩展获得极长持续，但可能不再是原人"
+  }
+]

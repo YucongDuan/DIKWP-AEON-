@@ -1,0 +1,469 @@
+{
+  "schema": "safe-source-preparation/v1",
+  "status": "STRUCTURALLY_PREPARED_UNTESTED",
+  "prepared_at_utc": "2026-09-07T05:18:25.676967+00:00",
+  "source": {
+    "archive_path": "DIKWP_AEON2_MVP.zip",
+    "archive_bytes": 71941,
+    "sha256": "69e2b9f29bcd2ed6b9fd9f654edee0c60eafbd2e2193ffa33f3119e3a8d0fd8b",
+    "source_url": "https://raw.githubusercontent.com/YucongDuan/DIKWP-AEON-/9d8489e44d1f1e012f3a68b978a909b60bc99be5/DIKWP_AEON2_MVP.zip",
+    "original_unchanged": true
+  },
+  "destination": "source-distribution/DIKWP_AEON2_MVP-11adc808f0",
+  "unwrapped_directory": "DIKWP_AEON2_MVP",
+  "project_marker_directories": [
+    "."
+  ],
+  "limits": {
+    "max_entries": 20000,
+    "max_file_bytes": 103809024,
+    "max_total_bytes": 536870912,
+    "max_archive_bytes": 104857600,
+    "max_ratio": 200.0,
+    "max_path_depth": 64,
+    "max_path_bytes": 1024
+  },
+  "workflows": {
+    "included_in_source": false,
+    "authority": "",
+    "executed": false,
+    "default": "quarantine"
+  },
+  "warnings": [],
+  "files": [
+    {
+      "archive_path": "DIKWP_AEON2_MVP/",
+      "output_path": "source",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/",
+      "output_path": "source/src",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/",
+      "output_path": "source/src/dikwp_aeon2",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/__init__.py",
+      "output_path": "source/src/dikwp_aeon2/__init__.py",
+      "kind": "file",
+      "bytes": 110,
+      "sha256": "102046224bcbb42a0b2d5dbe015b69c6e5375406ed4346f21730ca4730bed852",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/models.py",
+      "output_path": "source/src/dikwp_aeon2/models.py",
+      "kind": "file",
+      "bytes": 2539,
+      "sha256": "9eddeea4f6bf8281777027f74e2e357f9701bd1e4a2484531c197e35cf0d9f1d",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/mesh.py",
+      "output_path": "source/src/dikwp_aeon2/mesh.py",
+      "kind": "file",
+      "bytes": 4007,
+      "sha256": "772de18d480798de404a628b2b23b16c9f020e353c59deee8a48a0ebf158d7c0",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/identity.py",
+      "output_path": "source/src/dikwp_aeon2/identity.py",
+      "kind": "file",
+      "bytes": 3077,
+      "sha256": "0de78c80ae59301b0b8b3d845af861ad05319a6cf1a8538e7b3d5db5112f74bc",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/gates.py",
+      "output_path": "source/src/dikwp_aeon2/gates.py",
+      "kind": "file",
+      "bytes": 1905,
+      "sha256": "902c0c6958672dafc730450b4947cd9d59f0ff7b80f614643b51ca820d0b6a8b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/routes.py",
+      "output_path": "source/src/dikwp_aeon2/routes.py",
+      "kind": "file",
+      "bytes": 2798,
+      "sha256": "e1880121190ec4e58cac25e5a9b79a8699a04c9c1371bab72844189a5d7e0bd4",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/simulator.py",
+      "output_path": "source/src/dikwp_aeon2/simulator.py",
+      "kind": "file",
+      "bytes": 5763,
+      "sha256": "f28fbb60824274089b203a99aa057bcd36370ae89462140a4736d0b5fd64a4fa",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/reporting.py",
+      "output_path": "source/src/dikwp_aeon2/reporting.py",
+      "kind": "file",
+      "bytes": 10516,
+      "sha256": "3c4392084b624a710e2460f808ceadce90ab9b8d848da87b53511b4ef5de8265",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/cli.py",
+      "output_path": "source/src/dikwp_aeon2/cli.py",
+      "kind": "file",
+      "bytes": 4020,
+      "sha256": "5f357deda775fe9a8e72a0418d27e7bfeb89679119cf6307bb0fa967d9ff16b7",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/__main__.py",
+      "output_path": "source/src/dikwp_aeon2/__main__.py",
+      "kind": "file",
+      "bytes": 47,
+      "sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/handover.py",
+      "output_path": "source/src/dikwp_aeon2/handover.py",
+      "kind": "file",
+      "bytes": 2833,
+      "sha256": "189c5432886b961ad8042602e063ba47845ad3f1a81db265ba3cc50f21e53552",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/src/dikwp_aeon2/experiments.py",
+      "output_path": "source/src/dikwp_aeon2/experiments.py",
+      "kind": "file",
+      "bytes": 6675,
+      "sha256": "250449c3fd5af50c5182b872af4a19e6ad91b04b8588b5b427b6131eb3cde03c",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/config/",
+      "output_path": "source/config",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/config/routes.json",
+      "output_path": "source/config/routes.json",
+      "kind": "file",
+      "bytes": 11739,
+      "sha256": "de21b2dd276ef496d32e272e0558e502c0fe814626dc83df79fcd1b3a53e9d50",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/config/identity_hypotheses.json",
+      "output_path": "source/config/identity_hypotheses.json",
+      "kind": "file",
+      "bytes": 3839,
+      "sha256": "4a534073e6fec027b54b73dd487382d7465913c43a9f5b122fb60188ccffa464",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/config/prediction_contracts.json",
+      "output_path": "source/config/prediction_contracts.json",
+      "kind": "file",
+      "bytes": 4895,
+      "sha256": "cc63d1c1be0dc08035de51058e217a42e00abc6cb9813dc672b5738dd6313991",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/config/handover_protocol.json",
+      "output_path": "source/config/handover_protocol.json",
+      "kind": "file",
+      "bytes": 2156,
+      "sha256": "a116cd25fcb3f0db94a44c7f998556f16ff9069b9d5e76b3a5a230e8d4a9d77b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/examples/",
+      "output_path": "source/examples",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/examples/synthetic_information_self_passport.json",
+      "output_path": "source/examples/synthetic_information_self_passport.json",
+      "kind": "file",
+      "bytes": 1248,
+      "sha256": "cf5a63b8adda24b488c724d67a0126bbbbaec85782eeb08aa990d830025330a9",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/schemas/",
+      "output_path": "source/schemas",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/schemas/information_self_passport.schema.json",
+      "output_path": "source/schemas/information_self_passport.schema.json",
+      "kind": "file",
+      "bytes": 1338,
+      "sha256": "c117eefefd8d52a12a1c022f45f6687ee0978885335aae3c42c751588f00c098",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/tests/",
+      "output_path": "source/tests",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/tests/test_aeon2.py",
+      "output_path": "source/tests/test_aeon2.py",
+      "kind": "file",
+      "bytes": 4645,
+      "sha256": "3bb4e8abd5564c88e4e2435f0ec852df3ccc1097b76487471b4bf6dcd862de55",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/",
+      "output_path": "source/outputs",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/transform_registry.json",
+      "output_path": "source/outputs/transform_registry.json",
+      "kind": "file",
+      "bytes": 5049,
+      "sha256": "fbf73274fad6feee4f944f7d11014b496522d05b2cb4f7a761fc31bff84748c5",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/baseline_self_transformation_tensor.json",
+      "output_path": "source/outputs/baseline_self_transformation_tensor.json",
+      "kind": "file",
+      "bytes": 441,
+      "sha256": "41f80a34a6dada919706fe942c8a394e3e04b0c363371ca4e1038483bbea8759",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/route_summaries.json",
+      "output_path": "source/outputs/route_summaries.json",
+      "kind": "file",
+      "bytes": 58400,
+      "sha256": "f81da00dc9da8b7d0dd5554e09ac56dd58a4f637814c54b849232852131f78b2",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/route_summaries.csv",
+      "output_path": "source/outputs/route_summaries.csv",
+      "kind": "file",
+      "bytes": 4814,
+      "sha256": "e5d9db882879e2c7fce2ef7d864e35a0c3bf34b452673ed8dd845d6aff37cdea",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/example_outcomes.json",
+      "output_path": "source/outputs/example_outcomes.json",
+      "kind": "file",
+      "bytes": 63062,
+      "sha256": "804a8d7e38b9015648097e83e573a90393c2fadbda6332070c42e2f43137ce79",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/identity_lineage_demo.json",
+      "output_path": "source/outputs/identity_lineage_demo.json",
+      "kind": "file",
+      "bytes": 2634,
+      "sha256": "7b26a5c336ca4c7cb91cede8f0a88cded43a550049d4c9f8ba00112e9ce5ff2d",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/handover_trace.json",
+      "output_path": "source/outputs/handover_trace.json",
+      "kind": "file",
+      "bytes": 3144,
+      "sha256": "74120026d0f32b2358cee37cc3fa529f5dbb8f0fde719da0ecbfa20bcd772215",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/handover_summary.json",
+      "output_path": "source/outputs/handover_summary.json",
+      "kind": "file",
+      "bytes": 334,
+      "sha256": "8f37526eab731cdad6ee3e7a67383b8ed87bc3432cfd299f3c6d6e5d2c1c839d",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/falsification_suite.json",
+      "output_path": "source/outputs/falsification_suite.json",
+      "kind": "file",
+      "bytes": 4294,
+      "sha256": "2020d157ffb0fd15f20f8c2e8bd03b3ff38e751e2e34c8c8513dd9484d379bba",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/domain_comparison.json",
+      "output_path": "source/outputs/domain_comparison.json",
+      "kind": "file",
+      "bytes": 1661,
+      "sha256": "49e6cd5c2ef946fe16efeca54a598f4dab852d2cb6553a81dd7977c510765c0a",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/forecast_contracts.json",
+      "output_path": "source/outputs/forecast_contracts.json",
+      "kind": "file",
+      "bytes": 4889,
+      "sha256": "927a91ef4baf45566716341e4ec353ba0cbc32e149638be12c0c98b2fb52f892",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/dashboard.html",
+      "output_path": "source/outputs/dashboard.html",
+      "kind": "file",
+      "bytes": 18432,
+      "sha256": "f3f9ea8e730528168ce4a5fbd7c05b8914a5dac24a217a643bb083ff10f3779d",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/outputs/RUN_PROOF.json",
+      "output_path": "source/outputs/RUN_PROOF.json",
+      "kind": "file",
+      "bytes": 304,
+      "sha256": "735d28525dbb369156494450e134ea6601ce9880fc963f740544e509db2fb2a4",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/docs/",
+      "output_path": "source/docs",
+      "kind": "directory",
+      "bytes": 0,
+      "sha256": null,
+      "original_mode": "0o40755",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/docs/architecture.md",
+      "output_path": "source/docs/architecture.md",
+      "kind": "file",
+      "bytes": 813,
+      "sha256": "5b251f9a07141516244eb37fa464b04af3b466719fa0e2bb2fc135d8d7d0b556",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/pyproject.toml",
+      "output_path": "source/pyproject.toml",
+      "kind": "file",
+      "bytes": 465,
+      "sha256": "f232b96be9f36716bbb51ce9d2468db906718ec898ffa3527c60070eedcb5b71",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/requirements.txt",
+      "output_path": "source/requirements.txt",
+      "kind": "file",
+      "bytes": 32,
+      "sha256": "74c1b9d7e6103576c1f8c7bf2bf255e088ee5ab2c8f5d7f70dc757c0ae596011",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/LICENSE",
+      "output_path": "source/LICENSE",
+      "kind": "file",
+      "bytes": 639,
+      "sha256": "97f64c403767bbf9a045a1240b299189282ec626938a1201b05c54a47cbad95b",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/NOTICE",
+      "output_path": "source/NOTICE",
+      "kind": "file",
+      "bytes": 530,
+      "sha256": "7879c0e902d9620575d4103190652e7afebbd607a53481aaa92998d7a5fd04e8",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/README.md",
+      "output_path": "source/README.md",
+      "kind": "file",
+      "bytes": 2807,
+      "sha256": "67967b46252b08edbc5d4a7a27602b8b81af56e79f5b1ccb084129b6280d6160",
+      "original_mode": "0o100644",
+      "quarantined": false
+    },
+    {
+      "archive_path": "DIKWP_AEON2_MVP/MANIFEST.sha256",
+      "output_path": "source/MANIFEST.sha256",
+      "kind": "file",
+      "bytes": 3544,
+      "sha256": "8bcfd6e499e1e83f5367a94cfea2f80619151ea594c05c0ab86e9d277139aaa6",
+      "original_mode": "0o100644",
+      "quarantined": false
+    }
+  ],
+  "evidence_boundary": "Safety of ZIP paths/budgets only. No code, install, build, tests, network, git operation, license reassignment, or certification was performed.",
+  "nested_archive_policy": "Each ZIP recursively inspected to bounded depth; all versions preserved; see root SOURCE_PROVENANCE.json."
+}

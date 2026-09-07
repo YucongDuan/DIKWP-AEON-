@@ -1,0 +1,1876 @@
+[
+  {
+    "route_id": "R01_ARCHIVE",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.691,
+      "transform_fidelity": 0.2453,
+      "meta_rule_fidelity": 0.1172,
+      "causal_overlap": 0.0367,
+      "temporal_overlap": 0.0744,
+      "self_authorship": 0.0968,
+      "embodiment": 0.0786,
+      "valence_continuity": 0.0,
+      "autobiographical_continuity": 0.4237,
+      "relational_continuity": 0.2692,
+      "viability_closure": 0.0913,
+      "substrate_resilience": 0.6163,
+      "reversibility": 0.8856,
+      "fork_control": 0.8345
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.0875
+    },
+    "claim_class": "GENERATIVE_MEMORIAL",
+    "phenomenal_residual": 0.9457,
+    "gate": "HOLD",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "候选信息体缺乏足够的自我作者权，容易成为平台代理或静态仿真。"
+    ]
+  },
+  {
+    "route_id": "R02_MEMORIAL",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.5671,
+      "transform_fidelity": 0.3717,
+      "meta_rule_fidelity": 0.2475,
+      "causal_overlap": 0.0008,
+      "temporal_overlap": 0.096,
+      "self_authorship": 0.1442,
+      "embodiment": 0.1327,
+      "valence_continuity": 0.0952,
+      "autobiographical_continuity": 0.4742,
+      "relational_continuity": 0.3868,
+      "viability_closure": 0.1577,
+      "substrate_resilience": 0.4453,
+      "reversibility": 0.9063,
+      "fork_control": 0.5672
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.1346
+    },
+    "claim_class": "GENERATIVE_MEMORIAL",
+    "phenomenal_residual": 0.9125,
+    "gate": "HOLD",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "候选信息体缺乏足够的自我作者权，容易成为平台代理或静态仿真。"
+    ]
+  },
+  {
+    "route_id": "R03_PERSONA_TWIN",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.6533,
+      "transform_fidelity": 0.4264,
+      "meta_rule_fidelity": 0.3132,
+      "causal_overlap": 0.0836,
+      "temporal_overlap": 0.095,
+      "self_authorship": 0.2346,
+      "embodiment": 0.1205,
+      "valence_continuity": 0.1178,
+      "autobiographical_continuity": 0.4961,
+      "relational_continuity": 0.4688,
+      "viability_closure": 0.14,
+      "substrate_resilience": 0.5526,
+      "reversibility": 0.8726,
+      "fork_control": 0.5519
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.1672
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.8947,
+    "gate": "HOLD",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "候选信息体缺乏足够的自我作者权，容易成为平台代理或静态仿真。"
+    ]
+  },
+  {
+    "route_id": "R04_SEMANTIC_CAUSAL_TWIN",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.5769,
+      "transform_fidelity": 0.5105,
+      "meta_rule_fidelity": 0.391,
+      "causal_overlap": 0.1589,
+      "temporal_overlap": 0.2066,
+      "self_authorship": 0.3536,
+      "embodiment": 0.1573,
+      "valence_continuity": 0.1908,
+      "autobiographical_continuity": 0.6008,
+      "relational_continuity": 0.5556,
+      "viability_closure": 0.3127,
+      "substrate_resilience": 0.502,
+      "reversibility": 0.9307,
+      "fork_control": 0.693
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.5238,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.5362,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2477
+    },
+    "claim_class": "COGNITIVE_TWIN",
+    "phenomenal_residual": 0.8517,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R05_EXOCORTEX",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.4759,
+      "transform_fidelity": 0.4933,
+      "meta_rule_fidelity": 0.2656,
+      "causal_overlap": 0.4364,
+      "temporal_overlap": 0.4453,
+      "self_authorship": 0.4342,
+      "embodiment": 0.3064,
+      "valence_continuity": 0.2735,
+      "autobiographical_continuity": 0.5433,
+      "relational_continuity": 0.5257,
+      "viability_closure": 0.2827,
+      "substrate_resilience": 0.5177,
+      "reversibility": 0.7022,
+      "fork_control": 0.6983
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.5236,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3733
+    },
+    "claim_class": "DATA_ARCHIVE",
+    "phenomenal_residual": 0.7835,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R06_BIDIRECTIONAL_NEUROPROSTHESIS",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.4139,
+      "transform_fidelity": 0.3037,
+      "meta_rule_fidelity": 0.3237,
+      "causal_overlap": 0.5052,
+      "temporal_overlap": 0.559,
+      "self_authorship": 0.4471,
+      "embodiment": 0.4579,
+      "valence_continuity": 0.419,
+      "autobiographical_continuity": 0.4464,
+      "relational_continuity": 0.3365,
+      "viability_closure": 0.2826,
+      "substrate_resilience": 0.4835,
+      "reversibility": 0.7186,
+      "fork_control": 0.8157
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.4616
+    },
+    "claim_class": "DATA_ARCHIVE",
+    "phenomenal_residual": 0.7199,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R07_GRADUAL_REPLACEMENT",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.396,
+      "transform_fidelity": 0.3412,
+      "meta_rule_fidelity": 0.3145,
+      "causal_overlap": 0.4477,
+      "temporal_overlap": 0.3635,
+      "self_authorship": 0.372,
+      "embodiment": 0.468,
+      "valence_continuity": 0.3786,
+      "autobiographical_continuity": 0.4668,
+      "relational_continuity": 0.3266,
+      "viability_closure": 0.3177,
+      "substrate_resilience": 0.4199,
+      "reversibility": 0.6593,
+      "fork_control": 0.7379
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.4045
+    },
+    "claim_class": "DATA_ARCHIVE",
+    "phenomenal_residual": 0.7518,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R08_DYNAMIC_WBE",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.3938,
+      "transform_fidelity": 0.2818,
+      "meta_rule_fidelity": 0.3018,
+      "causal_overlap": 0.3244,
+      "temporal_overlap": 0.3138,
+      "self_authorship": 0.2564,
+      "embodiment": 0.3629,
+      "valence_continuity": 0.2983,
+      "autobiographical_continuity": 0.3024,
+      "relational_continuity": 0.3072,
+      "viability_closure": 0.2659,
+      "substrate_resilience": 0.5123,
+      "reversibility": 0.7407,
+      "fork_control": 0.7121
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3148
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.7947,
+    "gate": "HOLD",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "候选信息体缺乏足够的自我作者权，容易成为平台代理或静态仿真。"
+    ]
+  },
+  {
+    "route_id": "R09_DESTRUCTIVE_SCAN_COPY",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.2344,
+      "transform_fidelity": 0.2374,
+      "meta_rule_fidelity": 0.1668,
+      "causal_overlap": 0.0496,
+      "temporal_overlap": 0.0,
+      "self_authorship": 0.1645,
+      "embodiment": 0.0367,
+      "valence_continuity": 0.0607,
+      "autobiographical_continuity": 0.2689,
+      "relational_continuity": 0.1998,
+      "viability_closure": 0.1296,
+      "substrate_resilience": 0.4037,
+      "reversibility": 0.0215,
+      "fork_control": 0.4354
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.079
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.9428,
+    "gate": "BLOCK",
+    "fork_count": 3,
+    "loss_event": false,
+    "rationale": [
+      "该路线终止或破坏原生神经过程，因此即使复制精度很高，也存在不可消除的因果断裂。",
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "破坏性且基本不可逆，只能作为后继生成研究，不得作为本人迁移执行。"
+    ]
+  },
+  {
+    "route_id": "R10_PRESERVATION_EMULATION",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.3335,
+      "transform_fidelity": 0.1999,
+      "meta_rule_fidelity": 0.2199,
+      "causal_overlap": 0.0464,
+      "temporal_overlap": 0.0706,
+      "self_authorship": 0.1509,
+      "embodiment": 0.0733,
+      "valence_continuity": 0.0922,
+      "autobiographical_continuity": 0.2857,
+      "relational_continuity": 0.2144,
+      "viability_closure": 0.0618,
+      "substrate_resilience": 0.5327,
+      "reversibility": 0.0096,
+      "fork_control": 0.4336
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.1096
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.9209,
+    "gate": "BLOCK",
+    "fork_count": 3,
+    "loss_event": false,
+    "rationale": [
+      "该路线终止或破坏原生神经过程，因此即使复制精度很高，也存在不可消除的因果断裂。",
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "破坏性且基本不可逆，只能作为后继生成研究，不得作为本人迁移执行。"
+    ]
+  },
+  {
+    "route_id": "R11_COLLECTIVE_MIND",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.4638,
+      "transform_fidelity": 0.4495,
+      "meta_rule_fidelity": 0.3713,
+      "causal_overlap": 0.4333,
+      "temporal_overlap": 0.4353,
+      "self_authorship": 0.3499,
+      "embodiment": 0.3017,
+      "valence_continuity": 0.2449,
+      "autobiographical_continuity": 0.3924,
+      "relational_continuity": 0.5855,
+      "viability_closure": 0.5122,
+      "substrate_resilience": 0.6493,
+      "reversibility": 0.6638,
+      "fork_control": 0.5757
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3562
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.7772,
+    "gate": "HOLD",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "候选信息体缺乏足够的自我作者权，容易成为平台代理或静态仿真。"
+    ]
+  },
+  {
+    "route_id": "R12_INFORMATION_LIFE_LINEAGE",
+    "year": 2030,
+    "axes": {
+      "content_fidelity": 0.3318,
+      "transform_fidelity": 0.2903,
+      "meta_rule_fidelity": 0.3103,
+      "causal_overlap": 0.1812,
+      "temporal_overlap": 0.2877,
+      "self_authorship": 0.381,
+      "embodiment": 0.2653,
+      "valence_continuity": 0.3006,
+      "autobiographical_continuity": 0.2342,
+      "relational_continuity": 0.3757,
+      "viability_closure": 0.4274,
+      "substrate_resilience": 0.5611,
+      "reversibility": 0.5443,
+      "fork_control": 0.5981
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2725
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.8224,
+    "gate": "REVIEW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "迁移步骤回退能力不足，需要独立审查。"
+    ]
+  },
+  {
+    "route_id": "R01_ARCHIVE",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.6509,
+      "transform_fidelity": 0.2819,
+      "meta_rule_fidelity": 0.2451,
+      "causal_overlap": 0.0716,
+      "temporal_overlap": 0.0,
+      "self_authorship": 0.1509,
+      "embodiment": 0.1264,
+      "valence_continuity": 0.1363,
+      "autobiographical_continuity": 0.4651,
+      "relational_continuity": 0.3318,
+      "viability_closure": 0.0574,
+      "substrate_resilience": 0.5983,
+      "reversibility": 0.8367,
+      "fork_control": 0.848
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.1367
+    },
+    "claim_class": "GENERATIVE_MEMORIAL",
+    "phenomenal_residual": 0.9105,
+    "gate": "HOLD",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "候选信息体缺乏足够的自我作者权，容易成为平台代理或静态仿真。"
+    ]
+  },
+  {
+    "route_id": "R02_MEMORIAL",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.581,
+      "transform_fidelity": 0.4398,
+      "meta_rule_fidelity": 0.2218,
+      "causal_overlap": 0.0971,
+      "temporal_overlap": 0.093,
+      "self_authorship": 0.2812,
+      "embodiment": 0.2201,
+      "valence_continuity": 0.1924,
+      "autobiographical_continuity": 0.5954,
+      "relational_continuity": 0.4737,
+      "viability_closure": 0.2536,
+      "substrate_resilience": 0.4549,
+      "reversibility": 0.8887,
+      "fork_control": 0.5349
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2046
+    },
+    "claim_class": "GENERATIVE_MEMORIAL",
+    "phenomenal_residual": 0.8821,
+    "gate": "HOLD",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "候选信息体缺乏足够的自我作者权，容易成为平台代理或静态仿真。"
+    ]
+  },
+  {
+    "route_id": "R03_PERSONA_TWIN",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.7648,
+      "transform_fidelity": 0.4512,
+      "meta_rule_fidelity": 0.4712,
+      "causal_overlap": 0.0728,
+      "temporal_overlap": 0.0628,
+      "self_authorship": 0.3216,
+      "embodiment": 0.2473,
+      "valence_continuity": 0.2208,
+      "autobiographical_continuity": 0.641,
+      "relational_continuity": 0.7357,
+      "viability_closure": 0.2891,
+      "substrate_resilience": 0.6555,
+      "reversibility": 0.7734,
+      "fork_control": 0.7124
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.6058,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2372
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.8518,
+    "gate": "HOLD",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "候选信息体缺乏足够的自我作者权，容易成为平台代理或静态仿真。"
+    ]
+  },
+  {
+    "route_id": "R04_SEMANTIC_CAUSAL_TWIN",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.6662,
+      "transform_fidelity": 0.6321,
+      "meta_rule_fidelity": 0.5285,
+      "causal_overlap": 0.1768,
+      "temporal_overlap": 0.1979,
+      "self_authorship": 0.4604,
+      "embodiment": 0.3532,
+      "valence_continuity": 0.3766,
+      "autobiographical_continuity": 0.5959,
+      "relational_continuity": 0.651,
+      "viability_closure": 0.2776,
+      "substrate_resilience": 0.5491,
+      "reversibility": 0.9344,
+      "fork_control": 0.7064
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.4807,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6084,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.5981,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3437
+    },
+    "claim_class": "COGNITIVE_TWIN",
+    "phenomenal_residual": 0.7862,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R05_EXOCORTEX",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.444,
+      "transform_fidelity": 0.5158,
+      "meta_rule_fidelity": 0.4522,
+      "causal_overlap": 0.431,
+      "temporal_overlap": 0.4383,
+      "self_authorship": 0.3736,
+      "embodiment": 0.3984,
+      "valence_continuity": 0.2685,
+      "autobiographical_continuity": 0.5365,
+      "relational_continuity": 0.4732,
+      "viability_closure": 0.2833,
+      "substrate_resilience": 0.5116,
+      "reversibility": 0.789,
+      "fork_control": 0.7051
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3999
+    },
+    "claim_class": "DATA_ARCHIVE",
+    "phenomenal_residual": 0.7532,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R06_BIDIRECTIONAL_NEUROPROSTHESIS",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.4613,
+      "transform_fidelity": 0.5408,
+      "meta_rule_fidelity": 0.4991,
+      "causal_overlap": 0.677,
+      "temporal_overlap": 0.6953,
+      "self_authorship": 0.5507,
+      "embodiment": 0.6701,
+      "valence_continuity": 0.5051,
+      "autobiographical_continuity": 0.5914,
+      "relational_continuity": 0.5814,
+      "viability_closure": 0.316,
+      "substrate_resilience": 0.5578,
+      "reversibility": 0.6861,
+      "fork_control": 0.7964
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.6471,
+      "H2_NEURAL_CAUSAL": 0.6395,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.5975,
+      "H6_RELATIONAL_NARRATIVE": 0.5904,
+      "H7_PHENOMENAL_AGNOSTIC": 0.6099
+    },
+    "claim_class": "HYBRID_COSELF",
+    "phenomenal_residual": 0.6308,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R07_GRADUAL_REPLACEMENT",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.4783,
+      "transform_fidelity": 0.5362,
+      "meta_rule_fidelity": 0.4117,
+      "causal_overlap": 0.6244,
+      "temporal_overlap": 0.4536,
+      "self_authorship": 0.5174,
+      "embodiment": 0.6571,
+      "valence_continuity": 0.4326,
+      "autobiographical_continuity": 0.5425,
+      "relational_continuity": 0.5236,
+      "viability_closure": 0.4541,
+      "substrate_resilience": 0.4359,
+      "reversibility": 0.7034,
+      "fork_control": 0.7944
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.5458,
+      "H6_RELATIONAL_NARRATIVE": 0.5458,
+      "H7_PHENOMENAL_AGNOSTIC": 0.5248
+    },
+    "claim_class": "DATA_ARCHIVE",
+    "phenomenal_residual": 0.6833,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R08_DYNAMIC_WBE",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.4402,
+      "transform_fidelity": 0.3977,
+      "meta_rule_fidelity": 0.3956,
+      "causal_overlap": 0.3561,
+      "temporal_overlap": 0.3902,
+      "self_authorship": 0.3283,
+      "embodiment": 0.4363,
+      "valence_continuity": 0.4235,
+      "autobiographical_continuity": 0.329,
+      "relational_continuity": 0.3937,
+      "viability_closure": 0.2785,
+      "substrate_resilience": 0.5612,
+      "reversibility": 0.626,
+      "fork_control": 0.7358
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3897
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.7466,
+    "gate": "HOLD",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "候选信息体缺乏足够的自我作者权，容易成为平台代理或静态仿真。"
+    ]
+  },
+  {
+    "route_id": "R09_DESTRUCTIVE_SCAN_COPY",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.5774,
+      "transform_fidelity": 0.3823,
+      "meta_rule_fidelity": 0.4023,
+      "causal_overlap": 0.0897,
+      "temporal_overlap": 0.0949,
+      "self_authorship": 0.5554,
+      "embodiment": 0.2734,
+      "valence_continuity": 0.3124,
+      "autobiographical_continuity": 0.4782,
+      "relational_continuity": 0.5999,
+      "viability_closure": 0.3508,
+      "substrate_resilience": 0.6301,
+      "reversibility": 0.0797,
+      "fork_control": 0.6208
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2678
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.8389,
+    "gate": "BLOCK",
+    "fork_count": 3,
+    "loss_event": false,
+    "rationale": [
+      "该路线终止或破坏原生神经过程，因此即使复制精度很高，也存在不可消除的因果断裂。",
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "破坏性且基本不可逆，只能作为后继生成研究，不得作为本人迁移执行。"
+    ]
+  },
+  {
+    "route_id": "R10_PRESERVATION_EMULATION",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.6478,
+      "transform_fidelity": 0.3533,
+      "meta_rule_fidelity": 0.3733,
+      "causal_overlap": 0.1236,
+      "temporal_overlap": 0.1309,
+      "self_authorship": 0.3708,
+      "embodiment": 0.3811,
+      "valence_continuity": 0.4766,
+      "autobiographical_continuity": 0.5021,
+      "relational_continuity": 0.5273,
+      "viability_closure": 0.2567,
+      "substrate_resilience": 0.6432,
+      "reversibility": 0.0,
+      "fork_control": 0.6312
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.4898,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3169
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.7996,
+    "gate": "BLOCK",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "该路线终止或破坏原生神经过程，因此即使复制精度很高，也存在不可消除的因果断裂。",
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "破坏性且基本不可逆，只能作为后继生成研究，不得作为本人迁移执行。"
+    ]
+  },
+  {
+    "route_id": "R11_COLLECTIVE_MIND",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.5983,
+      "transform_fidelity": 0.6783,
+      "meta_rule_fidelity": 0.5271,
+      "causal_overlap": 0.7617,
+      "temporal_overlap": 0.5714,
+      "self_authorship": 0.6172,
+      "embodiment": 0.4695,
+      "valence_continuity": 0.5828,
+      "autobiographical_continuity": 0.5883,
+      "relational_continuity": 0.6151,
+      "viability_closure": 0.7152,
+      "substrate_resilience": 0.621,
+      "reversibility": 0.7888,
+      "fork_control": 0.6281
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.6254,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6077,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.6124,
+      "H7_PHENOMENAL_AGNOSTIC": 0.5902
+    },
+    "claim_class": "HYBRID_COSELF",
+    "phenomenal_residual": 0.6441,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "候选信息体具备资源监测、修复、迁移和自我维护能力，接近信息生命。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R12_INFORMATION_LIFE_LINEAGE",
+    "year": 2040,
+    "axes": {
+      "content_fidelity": 0.4961,
+      "transform_fidelity": 0.5593,
+      "meta_rule_fidelity": 0.4568,
+      "causal_overlap": 0.5794,
+      "temporal_overlap": 0.6532,
+      "self_authorship": 0.6263,
+      "embodiment": 0.5243,
+      "valence_continuity": 0.4491,
+      "autobiographical_continuity": 0.613,
+      "relational_continuity": 0.497,
+      "viability_closure": 0.554,
+      "substrate_resilience": 0.5574,
+      "reversibility": 0.6377,
+      "fork_control": 0.7249
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.5491,
+      "H6_RELATIONAL_NARRATIVE": 0.5737,
+      "H7_PHENOMENAL_AGNOSTIC": 0.5509
+    },
+    "claim_class": "HYBRID_COSELF",
+    "phenomenal_residual": 0.675,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R01_ARCHIVE",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.6358,
+      "transform_fidelity": 0.5774,
+      "meta_rule_fidelity": 0.5974,
+      "causal_overlap": 0.0631,
+      "temporal_overlap": 0.157,
+      "self_authorship": 0.4929,
+      "embodiment": 0.3259,
+      "valence_continuity": 0.3312,
+      "autobiographical_continuity": 0.7115,
+      "relational_continuity": 0.5023,
+      "viability_closure": 0.3273,
+      "substrate_resilience": 0.6432,
+      "reversibility": 0.7612,
+      "fork_control": 0.8673
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6195,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.5867,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3206
+    },
+    "claim_class": "GENERATIVE_MEMORIAL",
+    "phenomenal_residual": 0.8038,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R02_MEMORIAL",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.6358,
+      "transform_fidelity": 0.6099,
+      "meta_rule_fidelity": 0.3871,
+      "causal_overlap": 0.0937,
+      "temporal_overlap": 0.1184,
+      "self_authorship": 0.4231,
+      "embodiment": 0.3639,
+      "valence_continuity": 0.3294,
+      "autobiographical_continuity": 0.7259,
+      "relational_continuity": 0.4588,
+      "viability_closure": 0.312,
+      "substrate_resilience": 0.6315,
+      "reversibility": 0.8841,
+      "fork_control": 0.6168
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.5707,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3002
+    },
+    "claim_class": "GENERATIVE_MEMORIAL",
+    "phenomenal_residual": 0.8249,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R03_PERSONA_TWIN",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.787,
+      "transform_fidelity": 0.4642,
+      "meta_rule_fidelity": 0.4842,
+      "causal_overlap": 0.1887,
+      "temporal_overlap": 0.1503,
+      "self_authorship": 0.4378,
+      "embodiment": 0.3579,
+      "valence_continuity": 0.2869,
+      "autobiographical_continuity": 0.6269,
+      "relational_continuity": 0.775,
+      "viability_closure": 0.3372,
+      "substrate_resilience": 0.6333,
+      "reversibility": 0.7696,
+      "fork_control": 0.7337
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.6375,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3164
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.807,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R04_SEMANTIC_CAUSAL_TWIN",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.7561,
+      "transform_fidelity": 0.8361,
+      "meta_rule_fidelity": 0.6998,
+      "causal_overlap": 0.1286,
+      "temporal_overlap": 0.2159,
+      "self_authorship": 0.816,
+      "embodiment": 0.5864,
+      "valence_continuity": 0.6926,
+      "autobiographical_continuity": 0.5455,
+      "relational_continuity": 0.8031,
+      "viability_closure": 0.3794,
+      "substrate_resilience": 0.717,
+      "reversibility": 0.9345,
+      "fork_control": 0.6288
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.633,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7286,
+      "H5_EMBODIED_ENACTIVE": 0.552,
+      "H6_RELATIONAL_NARRATIVE": 0.6927,
+      "H7_PHENOMENAL_AGNOSTIC": 0.485
+    },
+    "claim_class": "BRANCH_DESCENDANT",
+    "phenomenal_residual": 0.6984,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R05_EXOCORTEX",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.561,
+      "transform_fidelity": 0.6155,
+      "meta_rule_fidelity": 0.498,
+      "causal_overlap": 0.5963,
+      "temporal_overlap": 0.4661,
+      "self_authorship": 0.6488,
+      "embodiment": 0.4112,
+      "valence_continuity": 0.5946,
+      "autobiographical_continuity": 0.6662,
+      "relational_continuity": 0.5641,
+      "viability_closure": 0.4093,
+      "substrate_resilience": 0.7251,
+      "reversibility": 0.8222,
+      "fork_control": 0.6897
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.5817,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.5969,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.6065,
+      "H7_PHENOMENAL_AGNOSTIC": 0.5392
+    },
+    "claim_class": "HYBRID_COSELF",
+    "phenomenal_residual": 0.6809,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R06_BIDIRECTIONAL_NEUROPROSTHESIS",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.5986,
+      "transform_fidelity": 0.6721,
+      "meta_rule_fidelity": 0.6921,
+      "causal_overlap": 1.0,
+      "temporal_overlap": 1.0,
+      "self_authorship": 0.7819,
+      "embodiment": 0.8618,
+      "valence_continuity": 0.6704,
+      "autobiographical_continuity": 0.7701,
+      "relational_continuity": 0.6303,
+      "viability_closure": 0.4625,
+      "substrate_resilience": 0.6913,
+      "reversibility": 0.8267,
+      "fork_control": 1.0
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.8727,
+      "H2_NEURAL_CAUSAL": 0.8892,
+      "H3_FUNCTIONAL_PROCESS": 0.7733,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7025,
+      "H5_EMBODIED_ENACTIVE": 0.807,
+      "H6_RELATIONAL_NARRATIVE": 0.7357,
+      "H7_PHENOMENAL_AGNOSTIC": 0.8426
+    },
+    "claim_class": "HYBRID_COSELF",
+    "phenomenal_residual": 0.4976,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R07_GRADUAL_REPLACEMENT",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.5593,
+      "transform_fidelity": 0.6393,
+      "meta_rule_fidelity": 0.5456,
+      "causal_overlap": 0.8837,
+      "temporal_overlap": 0.6129,
+      "self_authorship": 0.8406,
+      "embodiment": 0.8985,
+      "valence_continuity": 0.6467,
+      "autobiographical_continuity": 0.7687,
+      "relational_continuity": 0.6193,
+      "viability_closure": 0.828,
+      "substrate_resilience": 0.6901,
+      "reversibility": 0.8973,
+      "fork_control": 0.686
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.7838,
+      "H2_NEURAL_CAUSAL": 0.7509,
+      "H3_FUNCTIONAL_PROCESS": 0.6926,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6485,
+      "H5_EMBODIED_ENACTIVE": 0.7738,
+      "H6_RELATIONAL_NARRATIVE": 0.6754,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7438
+    },
+    "claim_class": "HYBRID_COSELF",
+    "phenomenal_residual": 0.5662,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "候选信息体具备资源监测、修复、迁移和自我维护能力，接近信息生命。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R08_DYNAMIC_WBE",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.8416,
+      "transform_fidelity": 0.6888,
+      "meta_rule_fidelity": 0.7088,
+      "causal_overlap": 0.6032,
+      "temporal_overlap": 0.695,
+      "self_authorship": 0.7148,
+      "embodiment": 0.7429,
+      "valence_continuity": 0.9037,
+      "autobiographical_continuity": 0.6378,
+      "relational_continuity": 0.8428,
+      "viability_closure": 0.7224,
+      "substrate_resilience": 0.7271,
+      "reversibility": 0.5217,
+      "fork_control": 0.7793
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.7058,
+      "H2_NEURAL_CAUSAL": 0.6782,
+      "H3_FUNCTIONAL_PROCESS": 0.693,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7363,
+      "H5_EMBODIED_ENACTIVE": 0.7416,
+      "H6_RELATIONAL_NARRATIVE": 0.7541,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7272
+    },
+    "claim_class": "HYBRID_COSELF",
+    "phenomenal_residual": 0.5503,
+    "gate": "REVIEW",
+    "fork_count": 3,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "候选信息体具备资源监测、修复、迁移和自我维护能力，接近信息生命。",
+      "迁移步骤回退能力不足，需要独立审查。"
+    ]
+  },
+  {
+    "route_id": "R09_DESTRUCTIVE_SCAN_COPY",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.7767,
+      "transform_fidelity": 0.5574,
+      "meta_rule_fidelity": 0.5774,
+      "causal_overlap": 0.1173,
+      "temporal_overlap": 0.2302,
+      "self_authorship": 0.9319,
+      "embodiment": 0.4547,
+      "valence_continuity": 0.5912,
+      "autobiographical_continuity": 0.5587,
+      "relational_continuity": 0.7214,
+      "viability_closure": 0.6108,
+      "substrate_resilience": 0.7491,
+      "reversibility": 0.1235,
+      "fork_control": 0.7099
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6602,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.6663,
+      "H7_PHENOMENAL_AGNOSTIC": 0.4396
+    },
+    "claim_class": "COGNITIVE_TWIN",
+    "phenomenal_residual": 0.7417,
+    "gate": "BLOCK",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "该路线终止或破坏原生神经过程，因此即使复制精度很高，也存在不可消除的因果断裂。",
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "破坏性且基本不可逆，只能作为后继生成研究，不得作为本人迁移执行。"
+    ]
+  },
+  {
+    "route_id": "R10_PRESERVATION_EMULATION",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.6751,
+      "transform_fidelity": 0.4958,
+      "meta_rule_fidelity": 0.5158,
+      "causal_overlap": 0.1578,
+      "temporal_overlap": 0.0724,
+      "self_authorship": 0.5044,
+      "embodiment": 0.57,
+      "valence_continuity": 0.6559,
+      "autobiographical_continuity": 0.5464,
+      "relational_continuity": 0.632,
+      "viability_closure": 0.3465,
+      "substrate_resilience": 0.6369,
+      "reversibility": 0.0272,
+      "fork_control": 0.7366
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.4494,
+      "H6_RELATIONAL_NARRATIVE": 0.5688,
+      "H7_PHENOMENAL_AGNOSTIC": 0.4109
+    },
+    "claim_class": "PERSONA_EMULATION",
+    "phenomenal_residual": 0.7387,
+    "gate": "BLOCK",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "该路线终止或破坏原生神经过程，因此即使复制精度很高，也存在不可消除的因果断裂。",
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "破坏性且基本不可逆，只能作为后继生成研究，不得作为本人迁移执行。"
+    ]
+  },
+  {
+    "route_id": "R11_COLLECTIVE_MIND",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.7416,
+      "transform_fidelity": 0.8216,
+      "meta_rule_fidelity": 0.6635,
+      "causal_overlap": 0.8961,
+      "temporal_overlap": 0.6999,
+      "self_authorship": 0.8406,
+      "embodiment": 0.5428,
+      "valence_continuity": 0.7528,
+      "autobiographical_continuity": 0.5345,
+      "relational_continuity": 0.6884,
+      "viability_closure": 0.7271,
+      "substrate_resilience": 0.7087,
+      "reversibility": 0.8879,
+      "fork_control": 0.6646
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.7686,
+      "H3_FUNCTIONAL_PROCESS": 0.7592,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7074,
+      "H5_EMBODIED_ENACTIVE": 0.7329,
+      "H6_RELATIONAL_NARRATIVE": 0.6878,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7119
+    },
+    "claim_class": "INFORMATION_LIFE",
+    "phenomenal_residual": 0.5687,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "候选信息体具备资源监测、修复、迁移和自我维护能力，接近信息生命。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R12_INFORMATION_LIFE_LINEAGE",
+    "year": 2060,
+    "axes": {
+      "content_fidelity": 0.6408,
+      "transform_fidelity": 0.7208,
+      "meta_rule_fidelity": 0.5517,
+      "causal_overlap": 0.6344,
+      "temporal_overlap": 0.8919,
+      "self_authorship": 0.7626,
+      "embodiment": 0.7657,
+      "valence_continuity": 0.604,
+      "autobiographical_continuity": 0.7512,
+      "relational_continuity": 0.5754,
+      "viability_closure": 0.7303,
+      "substrate_resilience": 0.5538,
+      "reversibility": 0.7487,
+      "fork_control": 0.9042
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.7334,
+      "H2_NEURAL_CAUSAL": 0.7184,
+      "H3_FUNCTIONAL_PROCESS": 0.6949,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.683,
+      "H5_EMBODIED_ENACTIVE": 0.7113,
+      "H6_RELATIONAL_NARRATIVE": 0.7071,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7096
+    },
+    "claim_class": "INFORMATION_LIFE",
+    "phenomenal_residual": 0.5838,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "候选信息体具备资源监测、修复、迁移和自我维护能力，接近信息生命。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R01_ARCHIVE",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.5575,
+      "transform_fidelity": 0.602,
+      "meta_rule_fidelity": 0.622,
+      "causal_overlap": 0.2075,
+      "temporal_overlap": 0.1265,
+      "self_authorship": 0.5194,
+      "embodiment": 0.4857,
+      "valence_continuity": 0.3817,
+      "autobiographical_continuity": 0.6909,
+      "relational_continuity": 0.5137,
+      "viability_closure": 0.3882,
+      "substrate_resilience": 0.6348,
+      "reversibility": 0.7339,
+      "fork_control": 0.939
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.4981,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6171,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.5867,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3829
+    },
+    "claim_class": "GENERATIVE_MEMORIAL",
+    "phenomenal_residual": 0.7635,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R02_MEMORIAL",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.6118,
+      "transform_fidelity": 0.5595,
+      "meta_rule_fidelity": 0.4427,
+      "causal_overlap": 0.1315,
+      "temporal_overlap": 0.2104,
+      "self_authorship": 0.5054,
+      "embodiment": 0.4175,
+      "valence_continuity": 0.362,
+      "autobiographical_continuity": 0.6538,
+      "relational_continuity": 0.57,
+      "viability_closure": 0.2372,
+      "substrate_resilience": 0.572,
+      "reversibility": 0.7885,
+      "fork_control": 0.6419
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.5699,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.5715,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3461
+    },
+    "claim_class": "GENERATIVE_MEMORIAL",
+    "phenomenal_residual": 0.7941,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R03_PERSONA_TWIN",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.8313,
+      "transform_fidelity": 0.6597,
+      "meta_rule_fidelity": 0.6797,
+      "causal_overlap": 0.1968,
+      "temporal_overlap": 0.1106,
+      "self_authorship": 0.5489,
+      "embodiment": 0.5053,
+      "valence_continuity": 0.3973,
+      "autobiographical_continuity": 0.7226,
+      "relational_continuity": 0.9581,
+      "viability_closure": 0.4268,
+      "substrate_resilience": 0.6279,
+      "reversibility": 0.7798,
+      "fork_control": 0.8635
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.5562,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7417,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.76,
+      "H7_PHENOMENAL_AGNOSTIC": 0.3955
+    },
+    "claim_class": "COGNITIVE_TWIN",
+    "phenomenal_residual": 0.7551,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R04_SEMANTIC_CAUSAL_TWIN",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.6973,
+      "transform_fidelity": 0.7773,
+      "meta_rule_fidelity": 0.6754,
+      "causal_overlap": 0.1469,
+      "temporal_overlap": 0.1662,
+      "self_authorship": 0.7113,
+      "embodiment": 0.4221,
+      "valence_continuity": 0.585,
+      "autobiographical_continuity": 0.5903,
+      "relational_continuity": 0.6795,
+      "viability_closure": 0.4415,
+      "substrate_resilience": 0.7095,
+      "reversibility": 0.8689,
+      "fork_control": 0.6316
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.5875,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.6876,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.6394,
+      "H7_PHENOMENAL_AGNOSTIC": 0.421
+    },
+    "claim_class": "BRANCH_DESCENDANT",
+    "phenomenal_residual": 0.7386,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R05_EXOCORTEX",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.6754,
+      "transform_fidelity": 0.7554,
+      "meta_rule_fidelity": 0.621,
+      "causal_overlap": 0.8676,
+      "temporal_overlap": 0.6628,
+      "self_authorship": 0.854,
+      "embodiment": 0.5912,
+      "valence_continuity": 0.7085,
+      "autobiographical_continuity": 1.0,
+      "relational_continuity": 0.7182,
+      "viability_closure": 0.5166,
+      "substrate_resilience": 0.6889,
+      "reversibility": 0.9155,
+      "fork_control": 0.541
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.7366,
+      "H2_NEURAL_CAUSAL": 0.7445,
+      "H3_FUNCTIONAL_PROCESS": 0.7678,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7532,
+      "H5_EMBODIED_ENACTIVE": 0.7183,
+      "H6_RELATIONAL_NARRATIVE": 0.7713,
+      "H7_PHENOMENAL_AGNOSTIC": 0.734
+    },
+    "claim_class": "HYBRID_COSELF",
+    "phenomenal_residual": 0.581,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R06_BIDIRECTIONAL_NEUROPROSTHESIS",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.2209,
+      "transform_fidelity": 0.2983,
+      "meta_rule_fidelity": 0.1116,
+      "causal_overlap": 0.1721,
+      "temporal_overlap": 0.179,
+      "self_authorship": 0.2653,
+      "embodiment": 0.1728,
+      "valence_continuity": 0.2044,
+      "autobiographical_continuity": 0.4693,
+      "relational_continuity": 0.2704,
+      "viability_closure": 0.0785,
+      "substrate_resilience": 0.3015,
+      "reversibility": 0.1531,
+      "fork_control": 0.3869
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.0,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.0,
+      "H5_EMBODIED_ENACTIVE": 0.0,
+      "H6_RELATIONAL_NARRATIVE": 0.0,
+      "H7_PHENOMENAL_AGNOSTIC": 0.2051
+    },
+    "claim_class": "DATA_ARCHIVE",
+    "phenomenal_residual": 0.8819,
+    "gate": "HOLD",
+    "fork_count": 1,
+    "loss_event": true,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "候选信息体缺乏足够的自我作者权，容易成为平台代理或静态仿真。"
+    ]
+  },
+  {
+    "route_id": "R07_GRADUAL_REPLACEMENT",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.6958,
+      "transform_fidelity": 0.7758,
+      "meta_rule_fidelity": 0.5685,
+      "causal_overlap": 0.867,
+      "temporal_overlap": 0.5992,
+      "self_authorship": 0.886,
+      "embodiment": 0.8322,
+      "valence_continuity": 0.5993,
+      "autobiographical_continuity": 0.8274,
+      "relational_continuity": 0.7051,
+      "viability_closure": 0.8027,
+      "substrate_resilience": 0.5593,
+      "reversibility": 0.7607,
+      "fork_control": 0.6049
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.7529,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.7474,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7274,
+      "H5_EMBODIED_ENACTIVE": 0.7668,
+      "H6_RELATIONAL_NARRATIVE": 0.7397,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7275
+    },
+    "claim_class": "HYBRID_COSELF",
+    "phenomenal_residual": 0.581,
+    "gate": "ALLOW",
+    "fork_count": 1,
+    "loss_event": false,
+    "rationale": [
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "候选信息体具备资源监测、修复、迁移和自我维护能力，接近信息生命。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R08_DYNAMIC_WBE",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.9631,
+      "transform_fidelity": 0.7336,
+      "meta_rule_fidelity": 0.7536,
+      "causal_overlap": 0.7511,
+      "temporal_overlap": 0.7983,
+      "self_authorship": 0.7259,
+      "embodiment": 0.7215,
+      "valence_continuity": 0.9147,
+      "autobiographical_continuity": 0.6617,
+      "relational_continuity": 0.8308,
+      "viability_closure": 0.582,
+      "substrate_resilience": 0.8146,
+      "reversibility": 0.6419,
+      "fork_control": 0.8763
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.7611,
+      "H2_NEURAL_CAUSAL": 0.7639,
+      "H3_FUNCTIONAL_PROCESS": 0.7449,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7874,
+      "H5_EMBODIED_ENACTIVE": 0.7713,
+      "H6_RELATIONAL_NARRATIVE": 0.7919,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7781
+    },
+    "claim_class": "MIGRATION_CANDIDATE",
+    "phenomenal_residual": 0.5198,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "满足迁移候选门槛，但现象意识连续性仍保持未决。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R09_DESTRUCTIVE_SCAN_COPY",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.8103,
+      "transform_fidelity": 0.5963,
+      "meta_rule_fidelity": 0.6163,
+      "causal_overlap": 0.1193,
+      "temporal_overlap": 0.1931,
+      "self_authorship": 0.8984,
+      "embodiment": 0.5143,
+      "valence_continuity": 0.6471,
+      "autobiographical_continuity": 0.5861,
+      "relational_continuity": 0.8442,
+      "viability_closure": 0.6211,
+      "substrate_resilience": 0.8257,
+      "reversibility": 0.103,
+      "fork_control": 0.7939
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.5712,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7013,
+      "H5_EMBODIED_ENACTIVE": 0.5273,
+      "H6_RELATIONAL_NARRATIVE": 0.7199,
+      "H7_PHENOMENAL_AGNOSTIC": 0.4586
+    },
+    "claim_class": "COGNITIVE_TWIN",
+    "phenomenal_residual": 0.7262,
+    "gate": "BLOCK",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "该路线终止或破坏原生神经过程，因此即使复制精度很高，也存在不可消除的因果断裂。",
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "破坏性且基本不可逆，只能作为后继生成研究，不得作为本人迁移执行。"
+    ]
+  },
+  {
+    "route_id": "R10_PRESERVATION_EMULATION",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.8242,
+      "transform_fidelity": 0.6119,
+      "meta_rule_fidelity": 0.6319,
+      "causal_overlap": 0.1178,
+      "temporal_overlap": 0.2123,
+      "self_authorship": 0.5987,
+      "embodiment": 0.6102,
+      "valence_continuity": 0.927,
+      "autobiographical_continuity": 0.7141,
+      "relational_continuity": 0.7503,
+      "viability_closure": 0.342,
+      "substrate_resilience": 0.8529,
+      "reversibility": 0.1502,
+      "fork_control": 0.8194
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.0,
+      "H2_NEURAL_CAUSAL": 0.0,
+      "H3_FUNCTIONAL_PROCESS": 0.5307,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7012,
+      "H5_EMBODIED_ENACTIVE": 0.5448,
+      "H6_RELATIONAL_NARRATIVE": 0.6968,
+      "H7_PHENOMENAL_AGNOSTIC": 0.5228
+    },
+    "claim_class": "COGNITIVE_TWIN",
+    "phenomenal_residual": 0.6724,
+    "gate": "BLOCK",
+    "fork_count": 3,
+    "loss_event": false,
+    "rationale": [
+      "该路线终止或破坏原生神经过程，因此即使复制精度很高，也存在不可消除的因果断裂。",
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "破坏性且基本不可逆，只能作为后继生成研究，不得作为本人迁移执行。"
+    ]
+  },
+  {
+    "route_id": "R11_COLLECTIVE_MIND",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.8001,
+      "transform_fidelity": 0.8801,
+      "meta_rule_fidelity": 0.818,
+      "causal_overlap": 1.0,
+      "temporal_overlap": 0.787,
+      "self_authorship": 0.9204,
+      "embodiment": 0.6458,
+      "valence_continuity": 0.7097,
+      "autobiographical_continuity": 0.504,
+      "relational_continuity": 0.7446,
+      "viability_closure": 0.8922,
+      "substrate_resilience": 0.7214,
+      "reversibility": 0.9118,
+      "fork_control": 0.7242
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.7648,
+      "H2_NEURAL_CAUSAL": 0.8513,
+      "H3_FUNCTIONAL_PROCESS": 0.8418,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7668,
+      "H5_EMBODIED_ENACTIVE": 0.8011,
+      "H6_RELATIONAL_NARRATIVE": 0.73,
+      "H7_PHENOMENAL_AGNOSTIC": 0.7756
+    },
+    "claim_class": "INFORMATION_LIFE",
+    "phenomenal_residual": 0.5248,
+    "gate": "ALLOW",
+    "fork_count": 3,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "候选信息体具备资源监测、修复、迁移和自我维护能力，接近信息生命。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  },
+  {
+    "route_id": "R12_INFORMATION_LIFE_LINEAGE",
+    "year": 2100,
+    "axes": {
+      "content_fidelity": 0.6938,
+      "transform_fidelity": 0.7738,
+      "meta_rule_fidelity": 0.6686,
+      "causal_overlap": 0.8777,
+      "temporal_overlap": 0.936,
+      "self_authorship": 0.7907,
+      "embodiment": 0.8339,
+      "valence_continuity": 0.7348,
+      "autobiographical_continuity": 0.9053,
+      "relational_continuity": 0.555,
+      "viability_closure": 0.791,
+      "substrate_resilience": 0.5678,
+      "reversibility": 0.8729,
+      "fork_control": 0.9368
+    },
+    "hypothesis_scores": {
+      "H1_BIOLOGICAL_ORGANISM": 0.8457,
+      "H2_NEURAL_CAUSAL": 0.8476,
+      "H3_FUNCTIONAL_PROCESS": 0.7819,
+      "H4_SEMANTIC_PSYCHOLOGICAL": 0.7539,
+      "H5_EMBODIED_ENACTIVE": 0.804,
+      "H6_RELATIONAL_NARRATIVE": 0.7552,
+      "H7_PHENOMENAL_AGNOSTIC": 0.8261
+    },
+    "claim_class": "INFORMATION_LIFE",
+    "phenomenal_residual": 0.5141,
+    "gate": "ALLOW",
+    "fork_count": 2,
+    "loss_event": false,
+    "rationale": [
+      "原主体与新实例可以同时存在，逻辑上形成分支而非唯一迁移。",
+      "路线允许原生与新基质长期重叠，可测试因果作者权的渐进交接。",
+      "不仅保存内容，还较好保留DIKWP×DIKWP转换拓扑。",
+      "候选信息体具备资源监测、修复、迁移和自我维护能力，接近信息生命。",
+      "证据、授权、分叉披露和回退机制满足当前研究沙箱门槛。"
+    ]
+  }
+]
