@@ -1,6 +1,8 @@
 # DIKWP-AEON²
 
-**信息生命永续、意识迁移与身份分叉操作系统**  
+Created by Yucong Duan (段玉聪).
+
+信息生命永续、意识迁移与身份分叉操作系统  
 Auditable · Evolving · Observer-indexed · Networked
 
 DIKWP-AEON² separates five claims that are routinely conflated:
@@ -16,9 +18,9 @@ phenomenal-continuity residual is retained even when operational evidence is str
 
 ## Core distinction
 
-- **Biological organism immortality** means the same organismal, metabolic, bodily and
+- Biological organism immortality means the same organismal, metabolic, bodily and
   neural self-producing process continues.
-- **Informational immortality** means a semantic-causal generative network can preserve
+- Informational immortality means a semantic-causal generative network can preserve
   provenance, transform D/I/K/W/P resources, revise its meta-rules, maintain itself across
   substrates, manage forks and remain accountable through time.
 
@@ -32,7 +34,7 @@ generate the next cognitive state:
 
 `baseline -> shadow -> assist -> co-control -> artificial-primary -> audited retirement`
 
-A route becomes only a **migration candidate** when it combines sustained causal and
+A route becomes only a migration candidate when it combines sustained causal and
 temporal overlap, DIKWP transformation fidelity, meta-rule fidelity, reversibility and
 identity-fork disclosure. It never certifies subjective continuity.
 
@@ -75,7 +77,7 @@ experience.
 <!-- DIKWP-SOURCE-VISIBILITY-START -->
 ## Browse source / 浏览源码
 
-[Source index / 源码入口](SOURCE_INDEX.md) expands the retained archive distribution into browsable files, with archive hashes and per-project provenance. Runtime tests: **NOT_RUN**.
+[Source index / 源码入口](SOURCE_INDEX.md) expands the retained archive distribution into browsable files, with archive hashes and per-project provenance. Runtime tests: NOT_RUN.
 
 原始压缩包 保留；新增可浏览源码、哈希与来源记录。运行与测试尚未执行，详情见源码入口。
 <!-- DIKWP-SOURCE-VISIBILITY-END -->
@@ -90,3 +92,7 @@ Research navigation, not verified software dependencies. / 研究导航，不代
 - [DIKWP-ACRS-0.5-Closed-World-Containment-Evaluation-System](https://github.com/YucongDuan/DIKWP-ACRS-0.5-Closed-World-Containment-Evaluation-System)
 - [DIKWP-CREDENCE-](https://github.com/YucongDuan/DIKWP-CREDENCE-)
 - [COSMOGENESIS-ZERO-1.0.0](https://github.com/YucongDuan/COSMOGENESIS-ZERO-1.0.0)
+
+## Current interface presentation
+
+[Open the interface source](source-distribution/DIKWP_AEON2_MVP-11adc808f0/source/outputs/dashboard.html) from the current repository download. See [interface and authorship notes](INTERFACE_NOTES.md) for English coverage, report generation and validation scope.

@@ -1,5 +1,11 @@
 from __future__ import annotations
 
+if __package__:
+    from ._ui_presentation import localize_html as _ui_localize_html
+else:
+    from _ui_presentation import localize_html as _ui_localize_html
+
+
 import csv
 import hashlib
 import html
@@ -13,7 +19,7 @@ from .simulator import route_decision_score
 
 def write_json(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
+    path.write_text(_ui_localize_html(json.dumps(data, ensure_ascii=False, indent=2)), encoding="utf-8")
 
 
 def write_summary_csv(path: Path, summaries: List[dict]) -> None:
@@ -105,7 +111,7 @@ main{{max-width:1280px;margin:auto;padding:42px 26px 80px}}h1{{font-size:clamp(3
 <h2>预测合同</h2><div class='grid'>{forecast_cards}</div>
 <h2>复现</h2><div class='card'><code>PYTHONPATH=src python -m dikwp_aeon2.cli --runs 250 --seed 7162026</code><br><code>PYTHONPATH=src python -m unittest discover -s tests -v</code></div>
 </main></body></html>"""
-    path.write_text(document, encoding="utf-8")
+    path.write_text(_ui_localize_html(document), encoding="utf-8")
 
 
 def sha256_manifest(root: Path, output: Path) -> None:
@@ -113,4 +119,4 @@ def sha256_manifest(root: Path, output: Path) -> None:
     for path in sorted(p for p in root.rglob("*") if p.is_file() and p != output):
         digest = hashlib.sha256(path.read_bytes()).hexdigest()
         lines.append(f"{digest}  {path.relative_to(root).as_posix()}")
-    output.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    output.write_text(_ui_localize_html("\n".join(lines) + "\n"), encoding="utf-8")
